@@ -1,4 +1,4 @@
-const VERSION = '2026.12.15-5';
+const VERSION = '2026.12.15-6';
 const CACHE = 'app-' + VERSION;
 const CORE = ['./','./index.html','./data.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 importScripts('./data.js');
@@ -8,6 +8,7 @@ self.addEventListener('activate', e => {
 });
 self.addEventListener('fetch', e => {
   const req = e.request; if (req.method !== 'GET') return;
+  if (req.url.includes('api.open-meteo.com')) return;
   const url = new URL(req.url);
   const netFirst = req.mode === 'navigate' || /\.(html|js|ics|webmanifest)$/.test(url.pathname) || url.pathname.endsWith('/');
   if (netFirst) {
@@ -19,11 +20,11 @@ self.addEventListener('fetch', e => {
 });
 function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 async function daily(){
-  let who=''; try{const r=await (await caches.open('ayar')).match('./ayar.json'); if(r) who=(await r.json()).who||'';}catch(e){}
+  let who='',custom=[]; try{const r=await (await caches.open('ayar')).match('./ayar.json'); if(r){const j=await r.json(); who=j.who||''; custom=j.custom||[];}}catch(e){}
   const now=new Date(), t=iso(now), tmD=new Date(now); tmD.setDate(tmD.getDate()+1); const tm=iso(tmD);
   const flag='./bildirildi-'+t+'-'+who; const c=await caches.open('ayar'); if(await c.match(flag)) return;
   const mine=e=>e.kind!=='tatil'&&(!who||!e.p.length||e.p.includes(who));
-  const a=PLAN.ev.filter(e=>mine(e)&&e.date===t), b=PLAN.ev.filter(e=>mine(e)&&e.date===tm);
+  const EV=PLAN.ev.concat(custom); const a=EV.filter(e=>mine(e)&&e.date===t), b=EV.filter(e=>mine(e)&&e.date===tm);
   if(a.length) await self.registration.showNotification('Bugün '+a.length+' iş',{body:a.map(e=>e.title).join('\n'),tag:'bugun',icon:'./icon-192.png'});
   if(b.length) await self.registration.showNotification('Yarın '+b.length+' iş',{body:b.map(e=>e.title).join('\n'),tag:'yarin',icon:'./icon-192.png'});
   await c.put(flag,new Response('1'));
