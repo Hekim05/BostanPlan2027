@@ -22,8 +22,10 @@ header{position:sticky;top:0;z-index:6;padding:calc(12px + env(safe-area-inset-t
 .logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;box-shadow:0 0 18px rgba(61,220,132,.45)}
 .logo svg{width:20px;height:20px;stroke:#04110b;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 header h1{font-size:16px;margin:0;flex:1;letter-spacing:.02em;font-weight:700;line-height:1.15}
-header h1 small{display:block;font-size:11px;font-weight:500;color:var(--mut);letter-spacing:.14em;text-transform:uppercase}
+header h1 small{display:block;font-size:10px;font-weight:500;color:var(--mut);letter-spacing:.1em;white-space:nowrap;text-transform:uppercase}
 #who{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.06) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%233ddc84' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--ink);border:1px solid rgba(61,220,132,.35);border-radius:12px;padding:8px 30px 8px 12px;font:600 14px Inter,system-ui,sans-serif;min-height:40px;letter-spacing:.04em}
+.clk{text-align:right;line-height:1.1;margin-right:2px}.clk b{display:block;font-size:19px;font-weight:700;letter-spacing:.02em;font-variant-numeric:tabular-nums;background:linear-gradient(90deg,#fff,#b6ffd6);-webkit-background-clip:text;background-clip:text;color:transparent}.clk b i{font-style:normal;font-size:12px;color:var(--mut);-webkit-text-fill-color:var(--mut);margin-left:2px}.clk span{font-size:10.5px;color:var(--mut);letter-spacing:.06em;white-space:nowrap}
+#who{padding-right:26px}
 #who option{background:#0d1714;color:var(--ink)}
 main{position:relative;z-index:1;padding:14px 16px 110px;max-width:720px;margin:0 auto}
 nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:6;display:flex;background:rgba(14,22,19,.78);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);border:1px solid var(--line);border-radius:20px;padding:4px;box-shadow:0 10px 40px rgba(0,0,0,.5);max-width:560px;margin:0 auto}
@@ -83,13 +85,13 @@ b{color:var(--ink)}
 </style>
 </head>
 <body>
-<header><div class="logo"><svg viewBox="0 0 24 24"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/></svg></div><h1>Bostan 2027<small>Bahar iş planı</small></h1><select id="who" aria-label="Ben kimim"></select></header>
+<header><div class="logo"><svg viewBox="0 0 24 24"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/></svg></div><h1>Bostan 2027<small>Bahar iş planı</small></h1><div class="clk" aria-live="off"><b id="clkT">--:--</b><span id="clkD"></span></div><select id="who" aria-label="Ben kimim"></select></header>
 <main id="main"></main>
 <div class="toast" id="toast"></div>
 <nav id="nav"></nav>
 <script src="./data.js"></script>
 <script>
-const APP_VERSION = '2026.12.15-4';
+const APP_VERSION = '2026.12.15-5';
 const IC={play:'<path d="M7 5l12 7-12 7z"/>',stop:'<rect x="6" y="6" width="12" height="12" rx="2"/>',seed:'<path d="M12 20v-8M12 12c0-4 3-7 7-7 0 4-3 7-7 7zM12 15c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/>',pot:'<path d="M6 13h12l-1.5 7h-9zM12 13V8M12 8c0-2.5 2-4 4.5-4 0 2.5-2 4-4.5 4zM12 10c0-2-1.6-3.2-3.6-3.2 0 2 1.6 3.2 3.6 3.2z"/>',shovel:'<path d="M14 4l6 6M17 7l-8.5 8.5M5 15l4 4-3 1-2-2z"/>',drop:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/>',cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',flag:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',loop:'<path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 14v4M10 16h4"/>',bell:'<path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/>'};
 const svg=(k,c)=>`<svg viewBox="0 0 24 24">${IC[k]}</svg>`;
 const KIND={baslar:['play','#3ddc84','İş başlıyor'],biter:['stop','#94a3b8','İş bitiyor'],ekim:['seed','#a3e635','Tohum ekimi'],sasirtma:['pot','#facc15','Şaşırtma'],dikim:['shovel','#ffb547','Dikim'],besleme:['drop','#22d3ee','Besleme'],kritik:['alert','#ff5c7a','Son tarih'],ders:['cap','#818cf8','Ders'],tatil:['flag','#c084fc','Tatil']};
@@ -119,7 +121,7 @@ bugun(){
   const pr=Math.max(0,Math.min(1,dd('2027-01-01',t)/dd('2027-01-01','2027-08-31')));const C=2*Math.PI*31;
   const ring=`<svg class="ring" viewBox="0 0 76 76"><defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#3ddc84"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><circle class="bg" cx="38" cy="38" r="31"/><circle class="fg" cx="38" cy="38" r="31" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pr)}" transform="rotate(-90 38 38)"/><text x="38" y="43" text-anchor="middle">%${Math.round(pr*100)}</text></svg>`;
   const hero=(l,n,sub)=>`<div class="card hero">${ring}<div><div class="lbl">${l}</div><b>${n}<small>gün</small></b><div class="sub">${sub}</div></div></div>`;
-  if(t<first)h+=hero('Sezon başlangıcına',dd(t,first),fmt(first,true)+' · '+fe.title.replace('Başlıyor: ',''));
+  if(t<first)h+=hero('Sezon başlangıcına',dd(t,first),fmt(first,true)+' · '+fe.title.replace('Başlıyor: ','').split(' (')[0]);
   else if(t<'2027-05-07')h+=hero('Fide dikimine',dd(t,'2027-05-07'),'7 Mayıs 2027 Cuma · 5 lokasyon');
   else if(t<='2027-08-31')h+=hero('Sezon sonuna',dd(t,'2027-08-31'),'31 Ağustos 2027');
   const myAll=mineEv.filter(e=>e.kind!=='tatil'),past=myAll.filter(e=>e.date<t),dn=myAll.filter(e=>done[e.id]).length;
@@ -208,6 +210,11 @@ if('serviceWorker' in navigator){
 }
 if(ls.get('updated','')===APP_VERSION){ls.set('updated','');setTimeout(()=>toast('Yeni sürüm yüklendi ('+APP_VERSION+'). Plan değiştiyse takvim dosyasını yeniden ekleyin.'),300)}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){notifyDue();render()}});
+function tick(){const d=new Date();const tz={timeZone:'Europe/Istanbul'};
+  const hm=d.toLocaleTimeString('tr-TR',{...tz,hour:'2-digit',minute:'2-digit'}),sec=d.toLocaleTimeString('tr-TR',{...tz,second:'2-digit'}).slice(-2);
+  $('#clkT').innerHTML=hm+'<i>:'+sec+'</i>';$('#clkD').textContent=d.toLocaleDateString('tr-TR',{...tz,day:'numeric',month:'short',weekday:'short'});
+  const n=iso(d);if(!qs.get('tarih')&&window._day&&window._day!==n){window._day=n;render();notifyDue()}window._day=window._day||n}
+tick();setInterval(tick,1000);
 render();notifyDue();
 </script>
 </body>
