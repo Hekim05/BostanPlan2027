@@ -133,7 +133,7 @@ input.i:focus,select.i:focus,textarea.i:focus{outline:none;border-color:rgba(61,
 <nav id="nav"></nav>
 <script src="./data.js"></script>
 <script>
-const APP_VERSION = '2026.12.15-6';
+const APP_VERSION = '2026.12.15-7';
 const IC={play:'<path d="M7 5l12 7-12 7z"/>',stop:'<rect x="6" y="6" width="12" height="12" rx="2"/>',seed:'<path d="M12 20v-8M12 12c0-4 3-7 7-7 0 4-3 7-7 7zM12 15c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/>',pot:'<path d="M6 13h12l-1.5 7h-9zM12 13V8M12 8c0-2.5 2-4 4.5-4 0 2.5-2 4-4.5 4zM12 10c0-2-1.6-3.2-3.6-3.2 0 2 1.6 3.2 3.6 3.2z"/>',shovel:'<path d="M14 4l6 6M17 7l-8.5 8.5M5 15l4 4-3 1-2-2z"/>',drop:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/>',cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',flag:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',loop:'<path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 14v4M10 16h4"/>',bell:'<path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/>'};
 const svg=(k,c)=>`<svg viewBox="0 0 24 24">${IC[k]}</svg>`;
 const KIND={baslar:['play','#3ddc84','İş başlıyor'],biter:['stop','#94a3b8','İş bitiyor'],ekim:['seed','#a3e635','Tohum ekimi'],sasirtma:['pot','#facc15','Şaşırtma'],dikim:['shovel','#ffb547','Dikim'],besleme:['drop','#22d3ee','Besleme'],kritik:['alert','#ff5c7a','Son tarih'],ders:['cap','#818cf8','Ders'],tatil:['flag','#c084fc','Tatil']};
@@ -254,11 +254,12 @@ function wxHtml(w){if(!w||!w.d)return '<div class="empty">Hava durumu alınamad�
  const field=['dikim','besleme'],fieldTask=/toprak işleme|çapalama|dikim|sertleştirme|bakım/i;
  d.time.forEach((t,i)=>{const mn=d.temperature_2m_min[i],mx=d.temperature_2m_max[i],pr=d.precipitation_sum[i]||0,pp=d.precipitation_probability_max[i]||0;
   const frost=mn<=2,wet=pr>=5||pp>=70;const dd=new Date(t+'T12:00');
-  cells+=`<div class="${frost||wet?'w':''}">${GUN[dd.getDay()].slice(0,3)}${svg(wxIcon(d.weather_code[i]))}<b>${Math.round(mx)}°</b>${Math.round(mn)}°${pr>=1?'<br>'+Math.round(pr)+' mm':''}</div>`;
+  cells+=`<div class="${frost||wet?'w':''}">${['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'][dd.getDay()]}${svg(wxIcon(d.weather_code[i]))}<b>${Math.round(mx)}°</b>${Math.round(mn)}°${pr>=1?'<br>'+Math.round(pr)+' mm':''}</div>`;
   const evs=mine.filter(e=>e.date===t&&(field.includes(e.kind)||e.kind==='ozel'||(e.kind==='baslar'&&fieldTask.test(e.title))));
   const og=PLAN.tasks.filter(x=>(!who||x.p.includes(who))&&fieldTask.test(x.n)&&x.spans.some(([a,b])=>a<=t&&t<=b));
   const names=[...evs.map(e=>e.title),...og.map(x=>x.n)].slice(0,3).join(', ');
-  if(frost)al+=`<div class="alert">${svg('snow')}<div><b>Don riski · ${fmt(t,true)}</b> (en düşük ${Math.round(mn)}°C). ${names?'O gün: '+names+'. ':''}Seradaki ve dışarıdaki fideleri koruyun, dikimi erteleyin.</div></div>`;
+  const fideVar=t>='2027-02-12'&&t<='2027-05-14';
+  if(frost&&(fideVar||names))al+=`<div class="alert">${svg('snow')}<div><b>Don riski · ${fmt(t,true)}</b> (en düşük ${Math.round(mn)}°C). ${names?'O gün: '+names+'. ':''}${fideVar?'Seradaki ve sertleştirmedeki fideleri koruyun; dikim ve sulamayı erteleyin.':'Dış işleri ve sulamayı gözden geçirin.'}</div></div>`;
   else if(wet&&names)al+=`<div class="alert y">${svg('rain')}<div><b>Yağmur · ${fmt(t,true)}</b> (${Math.round(pr)} mm, %${pp}). O gün: ${names}. Çapalama ve besleme için günü kontrol edin.</div></div>`});
  return `<div class="wx">${cells}</div>${al}<div class="note" style="margin-top:6px">Çayyolu çevresi, 7 günlük tahmin (Open-Meteo). Güncelleme: ${new Date(w.at).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'})}</div>`}
 
