@@ -1,0 +1,1782 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kent Tarim//Bahar 2027//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bostan 2027 Bahar
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VTIMEZONE
+TZID:Europe/Istanbul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f5deac3d2a-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Saha keşfi (kontrol listesi boşları\, sera ala
+ nı ölçümü)
+DESCRIPTION:Bostan hazırlık kontrol listesindeki saha bilgileri için\nS
+ orumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Saha keşfi (kontrol listesi boşları\, sera alan
+ ı ölçümü)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d9c06734c-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270106T123000
+DTEND;TZID=Europe/Istanbul:20270106T143000
+SUMMARY:🌱 Mutlukent · Ders 1: Meyve Ağaçlarında Budama
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 1: Meyve Ağaçlarında Budama
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4bfbce46f-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270107T130000
+DTEND;TZID=Europe/Istanbul:20270107T150000
+SUMMARY:🌱 Ata Kent · Ders 1: Meyve Ağaçlarında Budama
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 1: Meyve Ağaçlarında Budama
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a00fb5a2-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Budama (meyve\, gül\, asma)
+DESCRIPTION:2026 planında yoktu\; Ocak budama eğitimlerinin uygulaması\
+ nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Budama (meyve\, gül\, asma)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ab824638b1-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270113T123000
+DTEND;TZID=Europe/Istanbul:20270113T143000
+SUMMARY:🌱 Mutlukent · Ders 2: Gül\, Çalı Budaması
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 2: Gül\, Çalı Budaması
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25aef67b04-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270114T130000
+DTEND;TZID=Europe/Istanbul:20270114T150000
+SUMMARY:🌱 Ata Kent · Ders 2: Gül\, Çalı Budaması
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 2: Gül\, Çalı Budaması
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1b549355a7-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270120T123000
+DTEND;TZID=Europe/Istanbul:20270120T143000
+SUMMARY:🌱 Mutlukent · Ders 3: Aşılama ve Asma Budaması
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 3: Aşılama ve Asma Budaması
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11f0d6d40f-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270121T130000
+DTEND;TZID=Europe/Istanbul:20270121T150000
+SUMMARY:🌱 Ata Kent · Ders 3: Aşılama ve Asma Budaması
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 3: Aşılama ve Asma Budaması
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:55db9aa95d-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Sera hazırlığı (viyol\, torf\, karışım tem
+ ini\, temizlik)
+DESCRIPTION:İlk ekimden 3 hafta önce\; malzeme miktarları Sera sayfası
+ nda\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Sera hazırlığı (viyol\, torf\, karışım temi
+ ni\, temizlik)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6863198e6d-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270127T123000
+DTEND;TZID=Europe/Istanbul:20270127T143000
+SUMMARY:🌱 Mutlukent · Ders 4: Yerel Tohumun Önemi Nedir? / Tohumdan F
+ ideye Yolculuk
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 4: Yerel Tohumun Önemi Nedir? / Tohumdan Fi
+ deye Yolculuk
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3c978511f7-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270128T130000
+DTEND;TZID=Europe/Istanbul:20270128T150000
+SUMMARY:🌱 Ata Kent · Ders 4: Yerel Tohumun Önemi Nedir? / Tohumdan Fi
+ deye Yolculuk
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 4: Yerel Tohumun Önemi Nedir? / Tohumdan Fid
+ eye Yolculuk
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1013874e8a-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Saha keşfi (kontrol listesi boşları\, sera alanı
+  ölçümü)
+DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Saha keşfi (kontrol listesi boşları\, sera alanı 
+ ölçümü)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f5505e4607-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270203T123000
+DTEND;TZID=Europe/Istanbul:20270203T143000
+SUMMARY:🌱 Mutlukent · Ders 5: Sebzelerde Hastalıklar / Bitki Besinler
+ i ve Yaşayan Toprak
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 5: Sebzelerde Hastalıklar / Bitki Besinleri
+  ve Yaşayan Toprak
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2c051387d0-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270204T130000
+DTEND;TZID=Europe/Istanbul:20270204T150000
+SUMMARY:🌱 Ata Kent · Ders 5: Sebzelerde Hastalıklar / Bitki Besinleri
+  ve Yaşayan Toprak
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 5: Sebzelerde Hastalıklar / Bitki Besinleri 
+ ve Yaşayan Toprak
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dcc83d022f-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270210T123000
+DTEND;TZID=Europe/Istanbul:20270210T143000
+SUMMARY:🌱 Mutlukent · Ders 6: Bahçenizi Güzelleştirmek İçin Tekni
+ kler
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 6: Bahçenizi Güzelleştirmek İçin Teknik
+ ler
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43e768948f-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Sera hazırlığı (viyol\, torf\, karışım temini
+ \, temizlik)
+DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Sera hazırlığı (viyol\, torf\, karışım temini\
+ , temizlik)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e62d139047-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270211T130000
+DTEND;TZID=Europe/Istanbul:20270211T150000
+SUMMARY:🌱 Ata Kent · Ders 6: Bahçenizi Güzelleştirmek İçin Teknik
+ ler
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 6: Bahçenizi Güzelleştirmek İçin Teknikl
+ er
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ae9b9875a3-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Tohum atma
+DESCRIPTION:Sera sayfasındaki ekim tarihlerinden\; 2. dönem Ağustos (g
+ üz\, 2026 ile aynı)\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Tohum atma
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:63e0c068ec-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (1. parti): Fesleğen\, Papatya\, Ekinezya\, K. k
+ adife
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (1. parti): Fesleğen\, Papatya\, Ekinezya\, K. ka
+ dife
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e4cd5423d9-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Budama (meyve\, gül\, asma)
+DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Budama (meyve\, gül\, asma)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:72a9c46721-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Ahududu böğürtlen bakımı ata kent
+DESCRIPTION:Şubat 3H–4H\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Ahududu böğürtlen bakımı ata kent
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc7153b339-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270217T123000
+DTEND;TZID=Europe/Istanbul:20270217T143000
+SUMMARY:🌱 Mutlukent · Ders 7: Dış Mekân Bitkilerini Tanıyalım
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 7: Dış Mekân Bitkilerini Tanıyalım
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:36604d9f79-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270218T130000
+DTEND;TZID=Europe/Istanbul:20270218T150000
+SUMMARY:🌱 Ata Kent · Ders 7: Dış Mekân Bitkilerini Tanıyalım
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 7: Dış Mekân Bitkilerini Tanıyalım
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0db4e19946-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (son parti): Fesleğen\, Papatya\, Ekinezya\, K. 
+ kadife
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (son parti): Fesleğen\, Papatya\, Ekinezya\, K. k
+ adife
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6993493267-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270224T123000
+DTEND;TZID=Europe/Istanbul:20270224T143000
+SUMMARY:🌱 Mutlukent · Ders 8: 100 m² Alanda Bostan Kurulumu / Dost B
+ öcekler ve Uğurböceği Üretimi
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 8: 100 m² Alanda Bostan Kurulumu / Dost Bö
+ cekler ve Uğurböceği Üretimi
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6dd637b4e2-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270225T130000
+DTEND;TZID=Europe/Istanbul:20270225T150000
+SUMMARY:🌱 Ata Kent · Ders 8: 100 m² Alanda Bostan Kurulumu / Dost Bö
+ cekler ve Uğurböceği Üretimi
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 8: 100 m² Alanda Bostan Kurulumu / Dost Böc
+ ekler ve Uğurböceği Üretimi
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:465ff084b4-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Ahududu böğürtlen bakımı ata kent
+DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Ahududu böğürtlen bakımı ata kent
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:473f8f6a09-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270303T123000
+DTEND;TZID=Europe/Istanbul:20270303T143000
+SUMMARY:🌱 Mutlukent · Ders 9: Meyve Ağaçlarının Yetiştirilmesi ve
+  Hastalıklar
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 9: Meyve Ağaçlarının Yetiştirilmesi ve 
+ Hastalıklar
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eb7ebd32db-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270304T130000
+DTEND;TZID=Europe/Istanbul:20270304T150000
+SUMMARY:🌱 Ata Kent · Ders 9: Meyve Ağaçlarının Yetiştirilmesi ve 
+ Hastalıklar
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 9: Meyve Ağaçlarının Yetiştirilmesi ve H
+ astalıklar
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f220a47690-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Fideleme / şaşırtma
+DESCRIPTION:Sera sayfasındaki şaşırtma tarihlerinden\nSorumlu: SH\, RE
+ \, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Fideleme / şaşırtma
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c34b70c024-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (1. parti): Biber
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (1. parti): Biber
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d65386a38-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Iç mekan süs bitkileri – hazırlık (tür se
+ çimi\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
+DESCRIPTION:Eğitim programına göre: Mart 2H'de başlar\; bitki temini i
+ lk dersten (17 Mart) önce\, saksı/torf/çelik 3. dersten önce biter\nS
+ orumlu: SH\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Iç mekan süs bitkileri – hazırlık (tür seç
+ imi\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08ebadca25-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (son parti): Biber
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (son parti): Biber
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5f7c83f58b-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Şaşırtma: Fesleğen\, Papatya\, Ekinezya\, K. kadife
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Şaşırtma: Fesleğen\, Papatya\, Ekinezya\, K. kadife
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9d026f4d80-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Bahçıvanlık
+DESCRIPTION:Başlangıç 15 Mart (SH kararı)\; bitiş 4 Nisan TAHMİN (20
+ 26'daki 3 hafta korundu)\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Bahçıvanlık
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:294b327b8b-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Toprak işleme – dış ekip ve çapa motoru aya
+ rlama
+DESCRIPTION:KRİTİK: dış ekip kişi ve gün sayısı önceden kesinleş
+ meli\; çapa motoru belediye ekibiyle sağlanır. Detay: Toprak İşleme 
+ sayfası\nSorumlu: SH\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Toprak işleme – dış ekip ve çapa motoru ayar
+ lama
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1103b20066-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Enzim üretimi
+DESCRIPTION:Mart 3H–Nisan 1H\, Temmuz 3H–Ağustos 1H. Detay: Üretimle
+ r sayfası\nSorumlu: SH\, RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Enzim üretimi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:41d35f4fb1-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Iç mekan süs bitkileri – eğitimler (2 tanıt
+ ım + 1 uygulama)
+DESCRIPTION:Eğitim programından (kesin\, art arda 3 hafta): M 17\, 24\, 
+ 31 Mart / A 18\, 25 Mart\, 1 Nisan\nSorumlu: SH\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Iç mekan süs bitkileri – eğitimler (2 tanıt
+ ım + 1 uygulama)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ea69d681c-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Iç mekan süs bitkileri – bakım (sulama\, bes
+ leme\, saksı değişimi\, zararlı kontrolü)
+DESCRIPTION:Dersler başlayınca haftalık rutin\; Mart–Nisan saksı de
+ ğişimi yoğun\nSorumlu: SH\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Iç mekan süs bitkileri – bakım (sulama\, besl
+ eme\, saksı değişimi\, zararlı kontrolü)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2021c37071-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (1. parti): Domates\, Maydanoz
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (1. parti): Domates\, Maydanoz
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b6eb5f344e-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270317T123000
+DTEND;TZID=Europe/Istanbul:20270317T143000
+SUMMARY:🌱 Mutlukent · Ders 10: İç Mekân Bitkilerini Tanıyalım 1
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 10: İç Mekân Bitkilerini Tanıyalım 1
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a175f89483-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270318T130000
+DTEND;TZID=Europe/Istanbul:20270318T150000
+SUMMARY:🌱 Ata Kent · Ders 10: İç Mekân Bitkilerini Tanıyalım 1
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 10: İç Mekân Bitkilerini Tanıyalım 1
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1303875ca2-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (son parti): Domates\, Maydanoz
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (son parti): Domates\, Maydanoz
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4cac42945e-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270324T123000
+DTEND;TZID=Europe/Istanbul:20270324T143000
+SUMMARY:🌱 Mutlukent · Ders 11: İç Mekân Bitkilerini Tanıyalım 2
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 11: İç Mekân Bitkilerini Tanıyalım 2
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7174a61c6d-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270325T130000
+DTEND;TZID=Europe/Istanbul:20270325T150000
+SUMMARY:🌱 Ata Kent · Ders 11: İç Mekân Bitkilerini Tanıyalım 2
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 11: İç Mekân Bitkilerini Tanıyalım 2
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2038dffa83-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (1. parti): Roka\, Havuç
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (1. parti): Roka\, Havuç
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81af040c18-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Iç mekan süs bitkileri – hazırlık (tür seçim
+ i\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
+DESCRIPTION:Sorumlu: SH\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Iç mekan süs bitkileri – hazırlık (tür seçimi
+ \, bitki/çelik temini\, saksı\, karışım\, ders materyali)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f17ebe54ec-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (1. parti): K. kabaklar\, Marul\, Kıvırcık\, B
+ . kabağı
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (1. parti): K. kabaklar\, Marul\, Kıvırcık\, B.
+  kabağı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e79a613753-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270331T123000
+DTEND;TZID=Europe/Istanbul:20270331T143000
+SUMMARY:🌱 Mutlukent · Ders 12: İç Mekân Bitkilerinde Bakım Uygulam
+ aları (uygulamalı)
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 12: İç Mekân Bitkilerinde Bakım Uygulama
+ ları (uygulamalı)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd634aab7d-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Skulent\, yosun ve kaktüs üretimi
+DESCRIPTION:Nisan 1H–Haziran 1H\nSorumlu: RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Skulent\, yosun ve kaktüs üretimi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7c9bb9bea0-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Iç mekan süs bitkileri – eğitimler (2 tanıtım
+  + 1 uygulama)
+DESCRIPTION:Sorumlu: SH\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Iç mekan süs bitkileri – eğitimler (2 tanıtım 
+ + 1 uygulama)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2271d07c53-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (1. parti): Süs kabağı\, Kavun\, Mısır
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (1. parti): Süs kabağı\, Kavun\, Mısır
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ce12f944e-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Dış ekip (kişi/gün) ve çapa motoru kesinleşmeli
+DESCRIPTION:En geç Nisan 1. hafta. İki ekip eş zamanlı çalışacaksa 
+ belediyeden 2 çapa motoru istenmeli.\nSorumlu: SH\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dış ekip (kişi/gün) ve çapa motoru kesinleşmeli
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dış ekip (kişi/gün) ve çapa motoru kesinleşmeli
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c2e553d07-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270401T130000
+DTEND;TZID=Europe/Istanbul:20270401T150000
+SUMMARY:🌱 Ata Kent · Ders 12: İç Mekân Bitkilerinde Bakım Uygulama
+ ları (uygulamalı)
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 12: İç Mekân Bitkilerinde Bakım Uygulamal
+ arı (uygulamalı)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:290ab901bc-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Bahçıvanlık
+DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Bahçıvanlık
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b1196ae58-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (son parti): Roka\, Havuç
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (son parti): Roka\, Havuç
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6186e7629a-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (1. parti): Salatalık
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (1. parti): Salatalık
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6027fc1c0d-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Enzim üretimi
+DESCRIPTION:Sorumlu: SH\, RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Enzim üretimi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82e8314400-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (son parti): K. kabaklar\, Marul\, Kıvırcık\, 
+ B. kabağı
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (son parti): K. kabaklar\, Marul\, Kıvırcık\, B
+ . kabağı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:17a4f32238-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270407T123000
+DTEND;TZID=Europe/Istanbul:20270407T143000
+SUMMARY:🌱 Mutlukent · Ders 13: Sulama Sistemlerinde Pratik Bilgiler
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 13: Sulama Sistemlerinde Pratik Bilgiler
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60d40753cd-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Toprak işleme – yanmış gübre / karışım t
+ oprak ve kükürt temini\, kasalara dağıtım
+DESCRIPTION:3 kg/m² gübre + 40 g/m² toz kükürt (610 m² için 1.830 k
+ g + 24\,4 kg)\; Toprak İşleme sayfası\nSorumlu: RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Toprak işleme – yanmış gübre / karışım to
+ prak ve kükürt temini\, kasalara dağıtım
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:72726e9c68-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Bokaşi kompost yapımı
+DESCRIPTION:Nisan 2H–Mayıs 1H\, Ağustos 3H–4H. Detay: Üretimler say
+ fası\nSorumlu: SH\, RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Bokaşi kompost yapımı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ebf6ee4dfa-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (son parti): Süs kabağı\, Kavun\, Mısır
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (son parti): Süs kabağı\, Kavun\, Mısır
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b761fd7c5f-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270408T130000
+DTEND;TZID=Europe/Istanbul:20270408T150000
+SUMMARY:🌱 Ata Kent · Ders 13: Sulama Sistemlerinde Pratik Bilgiler
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 13: Sulama Sistemlerinde Pratik Bilgiler
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:562602ddfe-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Toprak işleme – dış ekip ve çapa motoru ayarla
+ ma
+DESCRIPTION:Sorumlu: SH\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Toprak işleme – dış ekip ve çapa motoru ayarlam
+ a
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9498f118ff-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Şaşırtma: Biber\, Maydanoz
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Şaşırtma: Biber\, Maydanoz
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d71c89ecd-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Tohum atma
+DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Tohum atma
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88fb971443-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Tohum ekimi (son parti): Salatalık
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tohum ekimi (son parti): Salatalık
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37e5af51b9-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270414T123000
+DTEND;TZID=Europe/Istanbul:20270414T143000
+SUMMARY:🌱 Mutlukent · Ders 14: Domates\, Biber Nasıl Yetiştirilir?
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 14: Domates\, Biber Nasıl Yetiştirilir?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc42982411-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Toprak işleme – kasaların çapalanması\, kü
+ kürdün karıştırılması (2 ekip eş zamanlı)
+DESCRIPTION:Karar: Nisan 3H–4H\, tüm kasalar dış ekiple çapa motoruy
+ la. Ekip 1: Ata + Çiğdem + Kreş)\, Ekip 2: Mutlukent + Alacaatlı\nSor
+ umlu: RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Toprak işleme – kasaların çapalanması\, kük
+ ürdün karıştırılması (2 ekip eş zamanlı)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60707c55c2-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Uğurböceği üretimi
+DESCRIPTION:Nisan 3H–Haziran 1H. Yalnız SH ve RE (SH\, 15.12.2026)\nSor
+ umlu: SH\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Uğurböceği üretimi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f92dfff44-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270415T130000
+DTEND;TZID=Europe/Istanbul:20270415T150000
+SUMMARY:🌱 Ata Kent · Ders 14: Domates\, Biber Nasıl Yetiştirilir?
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 14: Domates\, Biber Nasıl Yetiştirilir?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:44abfd3aa7-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Toprak işleme – yanmış gübre / karışım topr
+ ak ve kükürt temini\, kasalara dağıtım
+DESCRIPTION:Sorumlu: RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Toprak işleme – yanmış gübre / karışım topra
+ k ve kükürt temini\, kasalara dağıtım
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5af6c54386-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Şaşırtma: Domates
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Şaşırtma: Domates
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff854ab185-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Şaşırtma: Roka\, Havuç
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Şaşırtma: Roka\, Havuç
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6ee1ffab-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270421T123000
+DTEND;TZID=Europe/Istanbul:20270421T143000
+SUMMARY:🌱 Mutlukent · Ders 15: Salatalık\, Fasulye Nasıl Yetiştiril
+ ir?
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 15: Salatalık\, Fasulye Nasıl Yetiştirili
+ r?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6333722d92-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Şaşırtma: K. kabaklar\, Marul\, Kıvırcık\, B. kabağı
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Şaşırtma: K. kabaklar\, Marul\, Kıvırcık\, B. kabağı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:98170acb95-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270422T130000
+DTEND;TZID=Europe/Istanbul:20270422T150000
+SUMMARY:🌱 Ata Kent · Ders 15: Salatalık\, Fasulye Nasıl Yetiştirili
+ r?
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 15: Salatalık\, Fasulye Nasıl Yetiştirilir
+ ?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:990c52c156-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Şaşırtma: Süs kabağı\, Kavun\, Mısır
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Şaşırtma: Süs kabağı\, Kavun\, Mısır
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0809f99a93-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Fide sertleştirme (dış ortama alıştırma)
+DESCRIPTION:2026 planında yoktu\; dikimden önceki 10 gün\nSorumlu: RE\,
+  FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Fide sertleştirme (dış ortama alıştırma)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9138e8e6e-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Fideleme / şaşırtma
+DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Fideleme / şaşırtma
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0cde3a727-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Şaşırtma: Salatalık
+DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
+ SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Şaşırtma: Salatalık
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ecc4a1d53-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270428T123000
+DTEND;TZID=Europe/Istanbul:20270428T143000
+SUMMARY:🌱 Mutlukent · Ders 16: Mısır\, Kabak ve Kavun Nasıl Yetişt
+ irilir?
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 16: Mısır\, Kabak ve Kavun Nasıl Yetişti
+ rilir?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c012a35d3d-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270429T130000
+DTEND;TZID=Europe/Istanbul:20270429T150000
+SUMMARY:🌱 Ata Kent · Ders 16: Mısır\, Kabak ve Kavun Nasıl Yetişti
+ rilir?
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 16: Mısır\, Kabak ve Kavun Nasıl Yetiştir
+ ilir?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bad4470ae7-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Toprak işleme – kasaların çapalanması\, kükü
+ rdün karıştırılması (2 ekip eş zamanlı)
+DESCRIPTION:Sorumlu: RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Toprak işleme – kasaların çapalanması\, kükür
+ dün karıştırılması (2 ekip eş zamanlı)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ba7105e71-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Toprak işleme bitmiş olmalı
+DESCRIPTION:Dikim 7 Mayıs. 23 Nisan resmi tatil.\nSorumlu: RE\, FN\, ST\,
+  GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Toprak işleme bitmiş olmalı
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Toprak işleme bitmiş olmalı
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c4926d766b-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270505T123000
+DTEND;TZID=Europe/Istanbul:20270505T143000
+SUMMARY:🌱 Mutlukent · Ders 17: Çilek\, Marul Nasıl Yetiştirilir?
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 17: Çilek\, Marul Nasıl Yetiştirilir?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a2e2140dfa-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Fide sertleştirme (dış ortama alıştırma)
+DESCRIPTION:Sorumlu: RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Fide sertleştirme (dış ortama alıştırma)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:578c944467-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270506T130000
+DTEND;TZID=Europe/Istanbul:20270506T150000
+SUMMARY:🌱 Ata Kent · Ders 17: Çilek\, Marul Nasıl Yetiştirilir?
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 17: Çilek\, Marul Nasıl Yetiştirilir?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31bdbd49d3-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Fide dikim (5 lokasyon)
+DESCRIPTION:Dikim tarihine bağlı. 7 Mayıs'a alındı\, Kurban Bayramı'
+ ndan önce biter\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Fide dikim (5 lokasyon)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7ddb272973-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Bokaşi kompost yapımı
+DESCRIPTION:Sorumlu: SH\, RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Bokaşi kompost yapımı
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:76402e7235-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+TRANSP:TRANSPARENT
+SUMMARY:🌱 FİDE DİKİMİ – 5 lokasyon (7–14 Mayıs)
+DESCRIPTION:Dikim Kurban Bayramı (16–19 Mayıs) öncesi biter.\nSorumlu
+ : SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FİDE DİKİMİ – 5 lokasyon (7–14 Mayıs)
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FİDE DİKİMİ – 5 lokasyon (7–14 Mayıs)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc9651b51f-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270512T123000
+DTEND;TZID=Europe/Istanbul:20270512T143000
+SUMMARY:🌱 Mutlukent · Ders 18: Evde Kompost ve Solucan Gübresi Yapım
+ ı
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 18: Evde Kompost ve Solucan Gübresi Yapım
+ ı
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56aba09354-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270513T130000
+DTEND;TZID=Europe/Istanbul:20270513T150000
+SUMMARY:🌱 Ata Kent · Ders 18: Evde Kompost ve Solucan Gübresi Yapım
+ ı
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 18: Evde Kompost ve Solucan Gübresi Yapımı
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f682804ccf-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Fide dikim (5 lokasyon)
+DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Fide dikim (5 lokasyon)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c30307519-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Bakım: sulama\, çapa\, ot alma
+DESCRIPTION:2026 planında yoktu\; Haziran–Temmuz boştu\nSorumlu: SH\, 
+ RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Bakım: sulama\, çapa\, ot alma
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81679c1dc9-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270520T130000
+DTEND;TZID=Europe/Istanbul:20270520T150000
+SUMMARY:🌱 Ata Kent · Ders 19: Terraryum Nasıl Yapılır?
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 19: Terraryum Nasıl Yapılır?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:560b609bf4-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Dikim sonrası besleme (yanmış gübre\, solucan
+  gübresi\, hümik asit)
+DESCRIPTION:Dikimden 2 hafta sonra başlar\, 3 haftada bir (karar): 21 May
+ \, 11 Haz\, 2 Tem\, 23 Tem\, 13 Ağu. Miktarlar Toprak İşleme sayfasın
+ da\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Dikim sonrası besleme (yanmış gübre\, solucan 
+ gübresi\, hümik asit)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d08a0af8ce-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Dikim sonrası besleme
+DESCRIPTION:Uygulama başına toplam: 1.220 kg yanmış gübre (2 kg/m²)\
+ , 61 kg solucan gübresi (100 g/m²)\, 305 L hümik çözelti (5 L suya 5
+ 0 cc\, 500 ml/m²).\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dikim sonrası besleme
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:99c1483871-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270526T123000
+DTEND;TZID=Europe/Istanbul:20270526T143000
+SUMMARY:🌱 Mutlukent · Ders 19: Terraryum Nasıl Yapılır?
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 19: Terraryum Nasıl Yapılır?
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5bc79ef8da-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270527T130000
+DTEND;TZID=Europe/Istanbul:20270527T150000
+SUMMARY:🌱 Ata Kent · Ders 20: Yağmur Suyu Hasadı
+DESCRIPTION:
+LOCATION:Ata Kent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ata Kent · Ders 20: Yağmur Suyu Hasadı
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3af7798b2a-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;TZID=Europe/Istanbul:20270602T123000
+DTEND;TZID=Europe/Istanbul:20270602T143000
+SUMMARY:🌱 Mutlukent · Ders 20: Yağmur Suyu Hasadı
+DESCRIPTION:
+LOCATION:Mutlukent Kent Bostanı
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mutlukent · Ders 20: Yağmur Suyu Hasadı
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dc2944f4d8-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Skulent\, yosun ve kaktüs üretimi
+DESCRIPTION:Sorumlu: RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Skulent\, yosun ve kaktüs üretimi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0133d24855-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Uğurböceği üretimi
+DESCRIPTION:Sorumlu: SH\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Uğurböceği üretimi
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31f05ff343-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Dikim sonrası besleme
+DESCRIPTION:Uygulama başına toplam: 1.220 kg yanmış gübre (2 kg/m²)\
+ , 61 kg solucan gübresi (100 g/m²)\, 305 L hümik çözelti (5 L suya 5
+ 0 cc\, 500 ml/m²).\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dikim sonrası besleme
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a4b313cef0-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Dikim sonrası besleme
+DESCRIPTION:Uygulama başına toplam: 1.220 kg yanmış gübre (2 kg/m²)\
+ , 61 kg solucan gübresi (100 g/m²)\, 305 L hümik çözelti (5 L suya 5
+ 0 cc\, 500 ml/m²).\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dikim sonrası besleme
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08eab6ff38-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Enzim üretimi (2. dönem)
+DESCRIPTION:Mart 3H–Nisan 1H\, Temmuz 3H–Ağustos 1H. Detay: Üretimle
+ r sayfası\nSorumlu: SH\, RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Enzim üretimi (2. dönem)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b0e70bda3-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Dikim sonrası besleme
+DESCRIPTION:Uygulama başına toplam: 1.220 kg yanmış gübre (2 kg/m²)\
+ , 61 kg solucan gübresi (100 g/m²)\, 305 L hümik çözelti (5 L suya 5
+ 0 cc\, 500 ml/m²).\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dikim sonrası besleme
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:98c4e38ddd-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Enzim üretimi (2. dönem)
+DESCRIPTION:Sorumlu: SH\, RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Enzim üretimi (2. dönem)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9b2f6d50c1-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Tohum atma (güz)
+DESCRIPTION:Sera sayfasındaki ekim tarihlerinden\; 2. dönem Ağustos (g
+ üz\, 2026 ile aynı)\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Tohum atma (güz)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe019f391-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Tohum alma
+DESCRIPTION:Ağustos 2H–4H\nSorumlu: RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Tohum alma
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7db364869c-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Dikim sonrası besleme
+DESCRIPTION:Uygulama başına toplam: 1.220 kg yanmış gübre (2 kg/m²)\
+ , 61 kg solucan gübresi (100 g/m²)\, 305 L hümik çözelti (5 L suya 5
+ 0 cc\, 500 ml/m²).\nSorumlu: SH\, RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dikim sonrası besleme
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa2147031e-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Bokaşi kompost yapımı (güz)
+DESCRIPTION:Nisan 2H–Mayıs 1H\, Ağustos 3H–4H. Detay: Üretimler say
+ fası\nSorumlu: SH\, RE\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Bokaşi kompost yapımı (güz)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d99ecb0068-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Fideleme / şaşırtma (güz)
+DESCRIPTION:Sera sayfasındaki şaşırtma tarihlerinden\nSorumlu: SH\, RE
+ \, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Fideleme / şaşırtma (güz)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:57c3582ba7-ekip@kenttarim-2027
+DTSTAMP:20261215T122318Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Toprak işleme – kasaların çapalanması\, kü
+ kürdün karıştırılması (2 ekip eş zamanlı) (güz)
+DESCRIPTION:Karar: Nisan 3H–4H\, tüm kasalar dış ekiple çapa motoruy
+ la. Ekip 1: Ata + Çiğdem + Kreş)\, Ekip 2: Mutlukent + Alacaatlı\nSor
+ umlu: RE\, FN\, ST\, GB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Toprak işleme – kasaların çapalanması\, kük
+ ürdün karıştırılması (2 ekip eş zamanlı) (güz)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
