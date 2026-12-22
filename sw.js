@@ -1,4 +1,4 @@
-const VERSION = '2026.12.22-3';
+const VERSION = '2026.12.22-4';
 const CACHE = 'app-' + VERSION;
 const CORE = ['./','./index.html','./data.js','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 importScripts('./data.js');
