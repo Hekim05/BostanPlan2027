@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Kent Tarim//Bahar 2027//TR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Bostan 2027 Bahar (SH)
+X-WR-CALNAME:Bostan 2027 Bahar (SH*)
 X-WR-TIMEZONE:Europe/Istanbul
 BEGIN:VTIMEZONE
 TZID:Europe/Istanbul
@@ -15,52 +15,52 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a28a9f2c51-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+UID:c3f95cb479-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: 2027 yılı eğitim programı duyurusu – tek se
- fer (muhtarlıklar\, çankaya evleri\, belediye basın-yayın\, sosyal me
+ fer (muhtarlıklar\, Çankaya evleri\, belediye basın-yayın\, sosyal me
  dya)
-DESCRIPTION:SH kararı: 2027 eğitim programı bir kez\, en az 15 gün ön
- ce duyurulur. Program 13 Ocak'ta başlıyor → son gün 29 Aralık 2026 
- (takvim dışında\, ACİL)\nSorumlu: SH\, RE
+DESCRIPTION:SH* kararı: 2027 eğitim programı bir kez\, en az 15 gün ö
+ nce duyurulur. Program 13 Ocak'ta başlıyor → son gün 29 Aralık 2026
+  (takvim dışında\, ACİL)\nSorumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: 2027 yılı eğitim programı duyurusu – tek sef
- er (muhtarlıklar\, çankaya evleri\, belediye basın-yayın\, sosyal med
+ er (muhtarlıklar\, Çankaya evleri\, belediye basın-yayın\, sosyal med
  ya)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1774bba600-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+UID:2b3295c674-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: 2027 yılı eğitim programı duyurusu – tek sefer
-  (muhtarlıklar\, çankaya evleri\, belediye basın-yayın\, sosyal medya
+  (muhtarlıklar\, Çankaya evleri\, belediye basın-yayın\, sosyal medya
  )
-DESCRIPTION:Sorumlu: SH\, RE
+DESCRIPTION:Sorumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: 2027 yılı eğitim programı duyurusu – tek sefer 
- (muhtarlıklar\, çankaya evleri\, belediye basın-yayın\, sosyal medya)
+ (muhtarlıklar\, Çankaya evleri\, belediye basın-yayın\, sosyal medya)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5deac3d2a-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Saha keşfi (kontrol listesi boşları\, sera ala
  nı ölçümü)
 DESCRIPTION:Bostan hazırlık kontrol listesindeki saha bilgileri için\nS
- orumlu: SH\, RE\, FN\, ST\, GB
+ orumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Saha keşfi (kontrol listesi boşları\, sera alan
@@ -70,13 +70,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e7a00fb5a2-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Budama (meyve\, gül\, asma)
 DESCRIPTION:2026 planında yoktu\; Ocak budama eğitimlerinin uygulaması\
- nSorumlu: SH\, RE\, FN\, ST\, GB
+ nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Budama (meyve\, gül\, asma)
@@ -85,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38306b7b89-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270113T123000
 DTEND;TZID=Europe/Istanbul:20270113T143000
 SUMMARY:🌱 Mutlukent · Ders 1: Meyve Ağaçlarında Budama
@@ -99,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1ac77ee3af-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270114T130000
 DTEND;TZID=Europe/Istanbul:20270114T150000
 SUMMARY:🌱 Ata Kent · Ders 1: Meyve Ağaçlarında Budama
@@ -113,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:152982ea4e-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270120T123000
 DTEND;TZID=Europe/Istanbul:20270120T143000
 SUMMARY:🌱 Mutlukent · Ders 2: Gül\, Çalı Budaması
@@ -127,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3e5c3516f0-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270121T130000
 DTEND;TZID=Europe/Istanbul:20270121T150000
 SUMMARY:🌱 Ata Kent · Ders 2: Gül\, Çalı Budaması
@@ -141,14 +141,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:55db9aa95d-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Sera hazırlığı (viyol\, torf\, karışım tem
  ini\, temizlik)
 DESCRIPTION:İlk ekimden 3 hafta önce\; malzeme miktarları Sera sayfası
- nda\nSorumlu: SH\, RE\, FN\, ST\, GB
+ nda\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Sera hazırlığı (viyol\, torf\, karışım temi
@@ -158,7 +158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a998d94020-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270127T123000
 DTEND;TZID=Europe/Istanbul:20270127T143000
 SUMMARY:🌱 Mutlukent · Ders 3: Aşılama ve Asma Budaması
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e4f66140b3-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270128T130000
 DTEND;TZID=Europe/Istanbul:20270128T150000
 SUMMARY:🌱 Ata Kent · Ders 3: Aşılama ve Asma Budaması
@@ -186,13 +186,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1013874e8a-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Saha keşfi (kontrol listesi boşları\, sera alanı
   ölçümü)
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Saha keşfi (kontrol listesi boşları\, sera alanı 
@@ -202,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e64130b1f8-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270203T123000
 DTEND;TZID=Europe/Istanbul:20270203T143000
 SUMMARY:🌱 Mutlukent · Ders 4: Yerel Tohumun Önemi Nedir? / Tohumdan F
@@ -218,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3e0460aa17-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270204T130000
 DTEND;TZID=Europe/Istanbul:20270204T150000
 SUMMARY:🌱 Ata Kent · Ders 4: Yerel Tohumun Önemi Nedir? / Tohumdan Fi
@@ -234,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:27cf7599b2-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270210T123000
 DTEND;TZID=Europe/Istanbul:20270210T143000
 SUMMARY:🌱 Mutlukent · Ders 5: Sebzelerde Hastalıklar / Bitki Besinler
@@ -250,13 +250,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:43e768948f-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Sera hazırlığı (viyol\, torf\, karışım temini
  \, temizlik)
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Sera hazırlığı (viyol\, torf\, karışım temini\
@@ -266,7 +266,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e2e4eed94d-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270211T130000
 DTEND;TZID=Europe/Istanbul:20270211T150000
 SUMMARY:🌱 Ata Kent · Ders 5: Sebzelerde Hastalıklar / Bitki Besinleri
@@ -282,13 +282,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ae9b9875a3-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Tohum atma
 DESCRIPTION:Sera sayfasındaki ekim tarihlerinden\; 2. dönem Ağustos (g
- üz\, 2026 ile aynı)\nSorumlu: SH\, RE\, FN\, ST\, GB
+ üz\, 2026 ile aynı)\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Tohum atma
@@ -297,14 +297,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:63e0c068ec-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (1. parti): Fesleğen\, Papatya\, Ekinezya\, K. k
  adife
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (1. parti): Fesleğen\, Papatya\, Ekinezya\, K. ka
@@ -314,12 +314,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e4cd5423d9-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Budama (meyve\, gül\, asma)
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Budama (meyve\, gül\, asma)
@@ -328,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:356e6302a8-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270217T123000
 DTEND;TZID=Europe/Istanbul:20270217T143000
 SUMMARY:🌱 Mutlukent · Ders 6: Dış Mekân Bitkilerini Tanıyalım
@@ -342,7 +342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:59a056b11c-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270218T130000
 DTEND;TZID=Europe/Istanbul:20270218T150000
 SUMMARY:🌱 Ata Kent · Ders 6: Dış Mekân Bitkilerini Tanıyalım
@@ -356,14 +356,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0db4e19946-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (son parti): Fesleğen\, Papatya\, Ekinezya\, K. 
  kadife
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (son parti): Fesleğen\, Papatya\, Ekinezya\, K. k
@@ -373,18 +373,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08c8f3459b-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Ata Kent – böğürtlen ve frambuaz budama\, ç
  elik alma (Kent Tarım ekibi)
-DESCRIPTION:SH 22.12.2026: işi Kent Tarım ekibi yapar (dış ekip yok). 
- Tarih ÖNERİ: gözler uyanmadan\, kış sonu\; Ramazan Bayramı (9–11 
- Mart) ve bahçıvanlık (15 Mart) öncesi. Meyve vermiş eski dallar dipt
- en kesilir\, yeni dallar seyreltilip uçlanır\; budamadan çıkan sağl
+DESCRIPTION:SH* 22.12.2026: işi Kent Tarım ekibi yapar (dış ekip yok).
+  Tarih ÖNERİ: gözler uyanmadan\, kış sonu\; Ramazan Bayramı (9–11
+  Mart) ve bahçıvanlık (15 Mart) öncesi. Meyve vermiş eski dallar dip
+ ten kesilir\, yeni dallar seyreltilip uçlanır\; budamadan çıkan sağl
  ıklı dallardan çelik alınır\, seraya köklendirmeye konur.\nSorumlu:
-  SH\, RE\, FN\, ST\, GB
+  SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Ata Kent – böğürtlen ve frambuaz budama\, çe
@@ -394,7 +394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:045d066404-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270224T123000
 DTEND;TZID=Europe/Istanbul:20270224T143000
 SUMMARY:🌱 Mutlukent · Ders 7: 100m² Alanda Bostan Kurulumu / Dost Bö
@@ -410,7 +410,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0d80971746-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270225T130000
 DTEND;TZID=Europe/Istanbul:20270225T150000
 SUMMARY:🌱 Ata Kent · Ders 7: 100m² Alanda Bostan Kurulumu / Dost Böc
@@ -425,8 +425,26 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:8d5fac2f08-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Sulama ve kasa kontrolü (tüm bostanlar\; arıza
+ \, eksik\, tadilat listesi)
+DESCRIPTION:SH* 22.12.2026: Mart–Nisan\, Nisan ortasından önce. Tarih 
+ ÖNERİ: bayram (9–11 Mart) öncesi kontrol\, çıkan liste tadilata ve
+ rilir.\nSorumlu: SH*\, RE\, FN\, ST\, GB*
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Sulama ve kasa kontrolü (tüm bostanlar\; arıza\
+ , eksik\, tadilat listesi)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:aef443ed6b-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270303T123000
 DTEND;TZID=Europe/Istanbul:20270303T143000
 SUMMARY:🌱 Mutlukent · Ders 8: Meyve Ağaçlarının Yetiştirilmesi ve
@@ -442,7 +460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:251f79eb33-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270304T130000
 DTEND;TZID=Europe/Istanbul:20270304T150000
 SUMMARY:🌱 Ata Kent · Ders 8: Meyve Ağaçlarının Yetiştirilmesi ve 
@@ -458,13 +476,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f220a47690-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Fideleme / şaşırtma
-DESCRIPTION:Sera sayfasındaki şaşırtma tarihlerinden\nSorumlu: SH\, RE
- \, FN\, ST\, GB
+DESCRIPTION:Sera sayfasındaki şaşırtma tarihlerinden\nSorumlu: SH*\, R
+ E\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Fideleme / şaşırtma
@@ -473,13 +491,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7adbb8dc81-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Ata Kent – böğürtlen ve frambuaz budama\, çeli
  k alma (Kent Tarım ekibi)
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Ata Kent – böğürtlen ve frambuaz budama\, çelik
@@ -489,13 +507,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c34b70c024-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (1. parti): Biber
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (1. parti): Biber
@@ -503,32 +521,48 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5d65386a38-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+UID:2575ccf161-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 TRANSP:TRANSPARENT
-SUMMARY:🌱 Başlıyor: Iç mekan süs bitkileri – hazırlık (tür se
+SUMMARY:🌱 Başlıyor: İç mekan süs bitkileri – hazırlık (tür se
  çimi\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
 DESCRIPTION:Eğitim programına göre: Mart 2H'de başlar\; bitki temini i
  lk dersten (17 Mart) önce\, saksı/torf/çelik 3. dersten önce biter\nS
- orumlu: SH\, RE
+ orumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Başlıyor: Iç mekan süs bitkileri – hazırlık (tür seç
- imi\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
+DESCRIPTION:Başlıyor: İç mekan süs bitkileri – hazırlık (tür se
+ çimi\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:845f39125f-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Sulama ve kasa kontrolü (tüm bostanlar\; arıza\, 
+ eksik\, tadilat listesi)
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Sulama ve kasa kontrolü (tüm bostanlar\; arıza\, e
+ ksik\, tadilat listesi)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08ebadca25-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (son parti): Biber
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (son parti): Biber
@@ -537,13 +571,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5f7c83f58b-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Şaşırtma: Fesleğen\, Papatya\, Ekinezya\, K. kadife
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Şaşırtma: Fesleğen\, Papatya\, Ekinezya\, K. kadife
@@ -552,13 +586,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9d026f4d80-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Bahçıvanlık
-DESCRIPTION:Başlangıç 15 Mart (SH kararı)\; bitiş 4 Nisan TAHMİN (20
- 26'daki 3 hafta korundu)\nSorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Başlangıç 15 Mart (SH* kararı)\; bitiş 4 Nisan TAHMİN (2
+ 026'daki 3 hafta korundu)\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Bahçıvanlık
@@ -566,8 +600,26 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:2282b9ce6c-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Sulama ve kasa tadilatı (kontrolde çıkan eksik
+ lerin giderilmesi)
+DESCRIPTION:SH* 22.12.2026: Nisan ortasına gelmeden bitmeli (toprak işle
+ me 15 Nisan). Tadilatı belediye teknik ekibi yapar varsayımı ÖNERİ\;
+  SH*\, RE takip.\nSorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Sulama ve kasa tadilatı (kontrolde çıkan eksikl
+ erin giderilmesi)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:294b327b8b-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -575,8 +627,8 @@ SUMMARY:🌱 Başlıyor: Toprak işleme – dış ekip ve çapa motoru aya
  rlama
 DESCRIPTION:KRİTİK: dış ekip kişi ve gün sayısı önceden kesinleş
  meli\; çapa motoru belediye ekibiyle sağlanır. Detay: Toprak İşleme 
- sayfası. Gübre dağıtımından (8 Nisan) önce biter\nSorumlu: SH\, ST
- \, GB
+ sayfası. Gübre dağıtımından (8 Nisan) önce biter\nSorumlu: SH*\, S
+ T\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Toprak işleme – dış ekip ve çapa motoru ayar
@@ -586,13 +638,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1103b20066-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Enzim üretimi
 DESCRIPTION:Mart 3H–Nisan 1H\, Temmuz 3H–Ağustos 1H. Detay: Üretimle
- r sayfası\nSorumlu: SH\, RE\, ST\, GB
+ r sayfası | FN eklendi (SH*\, 22.12.2026)\nSorumlu: SH*\, RE\, FN\, ST\,
+  GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Enzim üretimi
@@ -600,48 +653,69 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:41d35f4fb1-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+UID:13778784df-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Çiçek Portakalı kreşi – tohum topu etkinli
+ ği (kreş müdürüyle planlanıyor): atıl tohumların kreşe verilmesi
+  + etkinlik
+DESCRIPTION:SH* 22.12.2026: Mart–Nisan\; planlama aşamasında. 1. aral
+ ık atıl tohumların kreşe teslimi\, 2. aralık okul öncesi öğrencil
+ erle tohum topu yapımı (kili kreş getirir). Tarih ve sorumlu ÖNERİ\;
+  kesin gün kreş müdürüyle belirlenecek.\nSorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Çiçek Portakalı kreşi – tohum topu etkinliğ
+ i (kreş müdürüyle planlanıyor): atıl tohumların kreşe verilmesi +
+  etkinlik
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efb9996a49-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 TRANSP:TRANSPARENT
-SUMMARY:🌱 Başlıyor: Iç mekan süs bitkileri – eğitimler (2 tanıt
- ım + 1 uygulama)
+SUMMARY:🌱 Başlıyor: İç mekan süs bitkileri – eğitimler (2 tanı
+ tım + 1 uygulama)
 DESCRIPTION:Eğitim programından (kesin\, art arda 3 hafta): M 17\, 24\, 
- 31 Mart / A 18\, 25 Mart\, 1 Nisan\nSorumlu: SH\, RE
+ 31 Mart / A 18\, 25 Mart\, 1 Nisan\nSorumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Başlıyor: Iç mekan süs bitkileri – eğitimler (2 tanıt
+DESCRIPTION:Başlıyor: İç mekan süs bitkileri – eğitimler (2 tanıt
  ım + 1 uygulama)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4ea69d681c-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+UID:aa3e838015-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 TRANSP:TRANSPARENT
-SUMMARY:🌱 Başlıyor: Iç mekan süs bitkileri – bakım (sulama\, bes
- leme\, saksı değişimi\, zararlı kontrolü)
+SUMMARY:🌱 Başlıyor: İç mekan süs bitkileri – bakım (sulama\, be
+ sleme\, saksı değişimi\, zararlı kontrolü)
 DESCRIPTION:Dersler başlayınca haftalık rutin\; Mart–Nisan saksı de
- ğişimi yoğun\nSorumlu: SH\, RE
+ ğişimi yoğun\nSorumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Başlıyor: Iç mekan süs bitkileri – bakım (sulama\, besl
- eme\, saksı değişimi\, zararlı kontrolü)
+DESCRIPTION:Başlıyor: İç mekan süs bitkileri – bakım (sulama\, bes
+ leme\, saksı değişimi\, zararlı kontrolü)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2021c37071-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (1. parti): Domates\, Maydanoz
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (1. parti): Domates\, Maydanoz
@@ -650,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebce611508-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270317T123000
 DTEND;TZID=Europe/Istanbul:20270317T143000
 SUMMARY:🌱 Mutlukent · Ders 9: İç Mekân Bitkilerini Tanıyalım 1: I
@@ -666,7 +740,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4e7e1274-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270318T130000
 DTEND;TZID=Europe/Istanbul:20270318T150000
 SUMMARY:🌱 Ata Kent · Ders 9: İç Mekân Bitkilerini Tanıyalım 1: I
@@ -681,14 +755,49 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:d91a6c889d-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Çiçek Portakalı kreşi – tohum topu etkinliği 
+ (kreş müdürüyle planlanıyor): atıl tohumların kreşe verilmesi + e
+ tkinlik
+DESCRIPTION:Sorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Çiçek Portakalı kreşi – tohum topu etkinliği (
+ kreş müdürüyle planlanıyor): atıl tohumların kreşe verilmesi + et
+ kinlik
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f12c9a3115-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Tohum topu etkinliği – basın-yayına haber (e
+ n az 1 hafta önce)
+DESCRIPTION:Etkinlik başlangıcına bağlı: etkinlik tarihi değişince 
+ bu satır da kayar. Sorumlu ÖNERİ.\nSorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Tohum topu etkinliği – basın-yayına haber (en
+  az 1 hafta önce)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:1303875ca2-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (son parti): Domates\, Maydanoz
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (son parti): Domates\, Maydanoz
@@ -697,7 +806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1e328694fe-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270324T123000
 DTEND;TZID=Europe/Istanbul:20270324T143000
 SUMMARY:🌱 Mutlukent · Ders 10: İç Mekân Bitkilerini Tanıyalım 2: 
@@ -713,7 +822,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01a0045278-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270325T130000
 DTEND;TZID=Europe/Istanbul:20270325T150000
 SUMMARY:🌱 Ata Kent · Ders 10: İç Mekân Bitkilerini Tanıyalım 2: S
@@ -729,13 +838,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c716265973-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (1. parti): Roka\, Havuç
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (1. parti): Roka\, Havuç
@@ -743,31 +852,47 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:81af040c18-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+UID:cf62852fc1-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Tohum topu etkinliği – basın-yayına haber (en a
+ z 1 hafta önce)
+DESCRIPTION:Sorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Tohum topu etkinliği – basın-yayına haber (en az
+  1 hafta önce)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:718ade7c62-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 TRANSP:TRANSPARENT
-SUMMARY:🌱 Bitiyor: Iç mekan süs bitkileri – hazırlık (tür seçim
- i\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
-DESCRIPTION:Sorumlu: SH\, RE
+SUMMARY:🌱 Bitiyor: İç mekan süs bitkileri – hazırlık (tür seçi
+ mi\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
+DESCRIPTION:Sorumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Bitiyor: Iç mekan süs bitkileri – hazırlık (tür seçimi
- \, bitki/çelik temini\, saksı\, karışım\, ders materyali)
+DESCRIPTION:Bitiyor: İç mekan süs bitkileri – hazırlık (tür seçim
+ i\, bitki/çelik temini\, saksı\, karışım\, ders materyali)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f17ebe54ec-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (1. parti): K. kabaklar\, Marul\, Kıvırcık\, B
  . kabağı
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (1. parti): K. kabaklar\, Marul\, Kıvırcık\, B.
@@ -777,7 +902,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bef5dc3fda-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270331T123000
 DTEND;TZID=Europe/Istanbul:20270331T143000
 SUMMARY:🌱 Mutlukent · Ders 11: İç Mekân Bitkilerinde Bakım Uygulam
@@ -794,30 +919,65 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7c9bb9bea0-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+UID:fc0cf49b94-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
-SUMMARY:🌱 Bitiyor: Iç mekan süs bitkileri – eğitimler (2 tanıtım
-  + 1 uygulama)
-DESCRIPTION:Sorumlu: SH\, RE
+SUMMARY:🌱 Başlıyor: Alacaatlı Mahalle Bostanı – ek kasa tesisi ve
+  kontrolü (yalnız ek kasa yapılacaksa)
+DESCRIPTION:SH* 22.12.2026: KOŞULLU iş. Ek kasa yapılacaksa Nisan için
+ de tesis edilip kontrolleri bitirilir. Sorumlu ve dış ekip ÖNERİ. Kas
+ a sayısı/ölçüsü belli değil.\nSorumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Bitiyor: Iç mekan süs bitkileri – eğitimler (2 tanıtım 
- + 1 uygulama)
+DESCRIPTION:Başlıyor: Alacaatlı Mahalle Bostanı – ek kasa tesisi ve 
+ kontrolü (yalnız ek kasa yapılacaksa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:29bfa3614e-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Ata Kent – çatı tadilatı için iletişim (ya
+ ğışların azaldığı dönem)
+DESCRIPTION:SH* 22.12.2026: Nisan–Mayıs içinde gerekli iletişim kurul
+ ur (ilgili belediye birimi). Sorumlu SH* ÖNERİ.\nSorumlu: SH*
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Ata Kent – çatı tadilatı için iletişim (ya
+ ğışların azaldığı dönem)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1bcdfef034-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: İç mekan süs bitkileri – eğitimler (2 tanıtı
+ m + 1 uygulama)
+DESCRIPTION:Sorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: İç mekan süs bitkileri – eğitimler (2 tanıtım
+  + 1 uygulama)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2271d07c53-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (1. parti): Süs kabağı\, Kavun\, Mısır
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (1. parti): Süs kabağı\, Kavun\, Mısır
@@ -826,13 +986,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ce12f944e-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Dış ekip (kişi/gün) ve çapa motoru kesinleşmeli
 DESCRIPTION:En geç Nisan 1. hafta. İki ekip eş zamanlı çalışacaksa 
- belediyeden 2 çapa motoru istenmeli.\nSorumlu: SH\, ST\, GB
+ belediyeden 2 çapa motoru istenmeli.\nSorumlu: SH*\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dış ekip (kişi/gün) ve çapa motoru kesinleşmeli
@@ -846,7 +1006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:39ac06e045-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270401T130000
 DTEND;TZID=Europe/Istanbul:20270401T150000
 SUMMARY:🌱 Ata Kent · Ders 11: İç Mekân Bitkilerinde Bakım Uygulama
@@ -864,13 +1024,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:616d59405e-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (son parti): Roka\, Havuç
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (son parti): Roka\, Havuç
@@ -879,12 +1039,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:290ab901bc-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Bahçıvanlık
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Bahçıvanlık
@@ -892,14 +1052,35 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fe92399c90-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Çiçek Portakalı kreşi – tohum topu etkinli
+ ği (kreş müdürüyle planlanıyor): atıl tohumların kreşe verilmesi
+  + etkinlik (2. dönem)
+DESCRIPTION:SH* 22.12.2026: Mart–Nisan\; planlama aşamasında. 1. aral
+ ık atıl tohumların kreşe teslimi\, 2. aralık okul öncesi öğrencil
+ erle tohum topu yapımı (kili kreş getirir). Tarih ve sorumlu ÖNERİ\;
+  kesin gün kreş müdürüyle belirlenecek.\nSorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Çiçek Portakalı kreşi – tohum topu etkinliğ
+ i (kreş müdürüyle planlanıyor): atıl tohumların kreşe verilmesi +
+  etkinlik (2. dönem)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6186e7629a-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (1. parti): Salatalık
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (1. parti): Salatalık
@@ -908,13 +1089,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d9632435ee-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Toprak işleme – dış ekip ve çapa motoru ayarla
  ma
-DESCRIPTION:Sorumlu: SH\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Toprak işleme – dış ekip ve çapa motoru ayarlam
@@ -924,12 +1105,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6027fc1c0d-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Enzim üretimi
-DESCRIPTION:Sorumlu: SH\, RE\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Enzim üretimi
@@ -938,14 +1119,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:82e8314400-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (son parti): K. kabaklar\, Marul\, Kıvırcık\, 
  B. kabağı
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (son parti): K. kabaklar\, Marul\, Kıvırcık\, B
@@ -955,7 +1136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c88a13f493-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270407T123000
 DTEND;TZID=Europe/Istanbul:20270407T143000
 SUMMARY:🌱 Mutlukent · Ders 12: Sulama Sistemlerinde Pratik Bilgiler
@@ -969,13 +1150,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:72726e9c68-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Bokaşi kompost yapımı
 DESCRIPTION:Nisan 2H–Mayıs 1H\, Ağustos 3H–4H. Detay: Üretimler say
- fası\nSorumlu: SH\, RE\, ST\, GB
+ fası | FN eklendi (SH*\, 22.12.2026)\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Bokaşi kompost yapımı
@@ -984,13 +1165,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebf6ee4dfa-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (son parti): Süs kabağı\, Kavun\, Mısır
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (son parti): Süs kabağı\, Kavun\, Mısır
@@ -999,7 +1180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a1c61bca85-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270408T130000
 DTEND;TZID=Europe/Istanbul:20270408T150000
 SUMMARY:🌱 Ata Kent · Ders 12: Sulama Sistemlerinde Pratik Bilgiler
@@ -1013,17 +1194,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ae2a52f34a-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Ata Kent – böğürtlen ve frambuaz ilk sürgü
  nleri bağlama\, yönlendirme (Kent Tarım ekibi)
-DESCRIPTION:SH 22.12.2026: Kent Tarım ekibi. Tarih ÖNERİ: ilk sürgünl
- er 20–30 cm olunca başlar\, haftada 1 kontrol\; yeni sürgünler tel/d
- esteğe bağlanır ve yönlendirilir\, sıra arası açık tutulur. Topra
- k işleme (15–30 Nisan) ve dikim haftasıyla çakışır\, kısa ziyare
- tlerle yapılır.\nSorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:SH* 22.12.2026: Kent Tarım ekibi. Tarih ÖNERİ: ilk sürgün
+ ler 20–30 cm olunca başlar\, haftada 1 kontrol\; yeni sürgünler tel/
+ desteğe bağlanır ve yönlendirilir\, sıra arası açık tutulur. Topr
+ ak işleme (15–30 Nisan) ve dikim haftasıyla çakışır\, kısa ziyar
+ etlerle yapılır.\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Ata Kent – böğürtlen ve frambuaz ilk sürgün
@@ -1032,14 +1213,35 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:8ec71caf6c-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Başlıyor: Parsel sahibi sıralı listesi ve KVKK metinli s
+ özleşmeler (temel sebzecilik dersine en az %70 katılım)
+DESCRIPTION:SH* 22.12.2026: Nisan ortasında\, derslere en az %70 katılan
+  kursiyerler parsel sahibi sıralı listesine girer\; seçilenlere KVKK m
+ etinli sözleşme imzalatılır. Tarih ve sorumlu ÖNERİ. 14/15 Nisan it
+ ibarıyla her bostanda 13 ders yapılmış olur (%70 = en az 10 ders)\, s
+ ebze dersleri 14/15 Nisan–5/6 Mayıs. Hangi derslerin sayılacağı AÇ
+ IK SORU.\nSorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Başlıyor: Parsel sahibi sıralı listesi ve KVKK metinli sö
+ zleşmeler (temel sebzecilik dersine en az %70 katılım)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:4512c83481-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Şaşırtma: Biber\, Maydanoz
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Şaşırtma: Biber\, Maydanoz
@@ -1048,12 +1250,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8d71c89ecd-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Tohum atma
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Tohum atma
@@ -1062,13 +1264,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:88fb971443-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Tohum ekimi (son parti): Salatalık
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tohum ekimi (son parti): Salatalık
@@ -1076,8 +1278,24 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:80ff8e8216-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Sulama ve kasa tadilatı (kontrolde çıkan eksikler
+ in giderilmesi)
+DESCRIPTION:Sorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Sulama ve kasa tadilatı (kontrolde çıkan eksikleri
+ n giderilmesi)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:15f5fc280b-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270414T123000
 DTEND;TZID=Europe/Istanbul:20270414T143000
 SUMMARY:🌱 Mutlukent · Ders 13: Domates\, Biber Nasıl Yetiştirilir?
@@ -1091,13 +1309,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:60707c55c2-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Uğurböceği üretimi
-DESCRIPTION:Nisan 3H–Haziran 1H. Yalnız SH ve RE (SH\, 15.12.2026)\nSor
- umlu: SH\, RE
+DESCRIPTION:Nisan 3H–Haziran 1H. Yalnız SH* ve RE (SH*\, 15.12.2026)\nS
+ orumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Uğurböceği üretimi
@@ -1106,7 +1324,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f95eeea068-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270415T130000
 DTEND;TZID=Europe/Istanbul:20270415T150000
 SUMMARY:🌱 Ata Kent · Ders 13: Domates\, Biber Nasıl Yetiştirilir?
@@ -1119,16 +1337,34 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:584599d9a5-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Çiçek Portakalı kreşi – tohum topu etkinliği 
+ (kreş müdürüyle planlanıyor): atıl tohumların kreşe verilmesi + e
+ tkinlik (2. dönem)
+DESCRIPTION:Sorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Çiçek Portakalı kreşi – tohum topu etkinliği (
+ kreş müdürüyle planlanıyor): atıl tohumların kreşe verilmesi + et
+ kinlik (2. dönem)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:be36bea603-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (2. haft
  a)
 DESCRIPTION:Haftalık kontrol: yeni sürgünleri tel/desteğe bağla ve y
- önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH\, RE\,
-  FN\, ST\, GB
+ önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH*\, RE\
+ , FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (2. hafta
@@ -1138,13 +1374,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:43c5a596c8-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Şaşırtma: Domates\, Roka\, Havuç
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Şaşırtma: Domates\, Roka\, Havuç
@@ -1153,7 +1389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dbc933a897-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270421T123000
 DTEND;TZID=Europe/Istanbul:20270421T143000
 SUMMARY:🌱 Mutlukent · Ders 14: Salatalık\, Fasulye Nasıl Yetiştiril
@@ -1169,13 +1405,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6333722d92-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Şaşırtma: K. kabaklar\, Marul\, Kıvırcık\, B. kabağı
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Şaşırtma: K. kabaklar\, Marul\, Kıvırcık\, B. kabağı
@@ -1184,7 +1420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b62269e87f-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270422T130000
 DTEND;TZID=Europe/Istanbul:20270422T150000
 SUMMARY:🌱 Ata Kent · Ders 14: Salatalık\, Fasulye Nasıl Yetiştirili
@@ -1199,16 +1435,32 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3a42be75b2-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Parsel sahibi sıralı listesi ve KVKK metinli sözl
+ eşmeler (temel sebzecilik dersine en az %70 katılım)
+DESCRIPTION:Sorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Parsel sahibi sıralı listesi ve KVKK metinli sözle
+ şmeler (temel sebzecilik dersine en az %70 katılım)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:755f2d2d2d-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (3. haft
  a)
 DESCRIPTION:Haftalık kontrol: yeni sürgünleri tel/desteğe bağla ve y
- önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH\, RE\,
-  FN\, ST\, GB
+ önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH*\, RE\
+ , FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (3. hafta
@@ -1218,13 +1470,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8bcc25ae3d-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Şaşırtma: Süs kabağı\, Kavun\, Mısır
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Şaşırtma: Süs kabağı\, Kavun\, Mısır
@@ -1233,12 +1485,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9138e8e6e-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Fideleme / şaşırtma
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Fideleme / şaşırtma
@@ -1247,13 +1499,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0cde3a727-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Şaşırtma: Salatalık
 DESCRIPTION:Seradaki ekim/şaşırtma takvimi (dikim 7 Mayıs).\nSorumlu: 
- SH\, RE\, FN\, ST\, GB
+ SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Şaşırtma: Salatalık
@@ -1262,7 +1514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:024989c483-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270428T123000
 DTEND;TZID=Europe/Istanbul:20270428T143000
 SUMMARY:🌱 Mutlukent · Ders 15: Mısır\, Kabak ve Kavun Nasıl Yetişt
@@ -1278,7 +1530,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:02953e8e43-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270429T130000
 DTEND;TZID=Europe/Istanbul:20270429T150000
 SUMMARY:🌱 Ata Kent · Ders 15: Mısır\, Kabak ve Kavun Nasıl Yetişti
@@ -1293,16 +1545,32 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:254615098d-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Alacaatlı Mahalle Bostanı – ek kasa tesisi ve ko
+ ntrolü (yalnız ek kasa yapılacaksa)
+DESCRIPTION:Sorumlu: SH*\, RE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Alacaatlı Mahalle Bostanı – ek kasa tesisi ve kon
+ trolü (yalnız ek kasa yapılacaksa)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:1571730299-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (4. haft
  a)
 DESCRIPTION:Haftalık kontrol: yeni sürgünleri tel/desteğe bağla ve y
- önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH\, RE\,
-  FN\, ST\, GB
+ önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH*\, RE\
+ , FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (4. hafta
@@ -1312,7 +1580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:16efe0d14f-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270505T123000
 DTEND;TZID=Europe/Istanbul:20270505T143000
 SUMMARY:🌱 Mutlukent · Ders 16: Çilek\, Marul Nasıl Yetiştirilir?
@@ -1326,7 +1594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e9358d4b-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270506T130000
 DTEND;TZID=Europe/Istanbul:20270506T150000
 SUMMARY:🌱 Ata Kent · Ders 16: Çilek\, Marul Nasıl Yetiştirilir?
@@ -1340,13 +1608,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:31bdbd49d3-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Fide dikim (5 lokasyon)
 DESCRIPTION:Dikim tarihine bağlı. 7 Mayıs'a alındı\, Kurban Bayramı'
- ndan önce biter\nSorumlu: SH\, RE\, FN\, ST\, GB
+ ndan önce biter\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Fide dikim (5 lokasyon)
@@ -1355,12 +1623,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ddb272973-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Bokaşi kompost yapımı
-DESCRIPTION:Sorumlu: SH\, RE\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Bokaşi kompost yapımı
@@ -1369,13 +1637,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:76402e7235-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 TRANSP:TRANSPARENT
 SUMMARY:🌱 FİDE DİKİMİ – 5 lokasyon (7–14 Mayıs)
 DESCRIPTION:Dikim Kurban Bayramı (16–19 Mayıs) öncesi biter.\nSorumlu
- : SH\, RE\, FN\, ST\, GB
+ : SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:FİDE DİKİMİ – 5 lokasyon (7–14 Mayıs)
@@ -1389,15 +1657,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9f9dd7c345-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (5. haft
  a)
 DESCRIPTION:Haftalık kontrol: yeni sürgünleri tel/desteğe bağla ve y
- önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH\, RE\,
-  FN\, ST\, GB
+ önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH*\, RE\
+ , FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (5. hafta
@@ -1407,7 +1675,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c82d742c6-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270512T123000
 DTEND;TZID=Europe/Istanbul:20270512T143000
 SUMMARY:🌱 Mutlukent · Ders 17: Evde Kompost ve Solucan Gübresi Yapım
@@ -1423,7 +1691,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec81804005-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270513T130000
 DTEND;TZID=Europe/Istanbul:20270513T150000
 SUMMARY:🌱 Ata Kent · Ders 17: Evde Kompost ve Solucan Gübresi Yapım
@@ -1438,12 +1706,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f682804ccf-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Fide dikim (5 lokasyon)
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Fide dikim (5 lokasyon)
@@ -1452,13 +1720,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9c30307519-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Bakım: sulama\, çapa\, ot alma
-DESCRIPTION:2026 planında yoktu\; Haziran–Temmuz boştu\nSorumlu: SH\, 
- RE\, FN\, ST\, GB
+DESCRIPTION:2026 planında yoktu\; Haziran–Temmuz boştu\nSorumlu: SH*\,
+  RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Bakım: sulama\, çapa\, ot alma
@@ -1467,15 +1735,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daa8e11776-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (6. haft
  a)
 DESCRIPTION:Haftalık kontrol: yeni sürgünleri tel/desteğe bağla ve y
- önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH\, RE\,
-  FN\, ST\, GB
+ önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH*\, RE\
+ , FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (6. hafta
@@ -1485,7 +1753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2304353117-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270520T130000
 DTEND;TZID=Europe/Istanbul:20270520T150000
 SUMMARY:🌱 Ata Kent · Ders 18: Terraryum Nasıl Yapılır? / Terraryum 
@@ -1501,7 +1769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6fae014bd2-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 TRANSP:TRANSPARENT
@@ -1509,7 +1777,7 @@ SUMMARY:🌱 Başlıyor: Dikim sonrası besleme – Kent Tarım alanları
  (yanmış gübre\, solucan gübresi\, hümik asit)
 DESCRIPTION:Yalnız Kent Tarım alanları (orta/küçük kasalar + her bos
  tanda 1 parsel). 3 haftada bir: 21 May\, 11 Haz\, 2 Tem\, 23 Tem\, 13 Ağ
- u\nSorumlu: SH\, RE\, FN\, ST\, GB
+ u\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Dikim sonrası besleme – Kent Tarım alanları (
@@ -1519,7 +1787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:52f56aa702-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 TRANSP:TRANSPARENT
@@ -1527,8 +1795,8 @@ SUMMARY:🌱 Dikim sonrası besleme (Kent Tarım alanları)
 DESCRIPTION:Yalnız Kent Tarım alanları (68 m²: orta/küçük kasalar +
   her bostanda 1 parsel). Uygulama başına: 136 kg yanmış gübre\, 6\,8
   kg solucan gübresi\, 34 L hümik çözelti (0\,34 L asit). Kursiyer par
- sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH\, RE\, FN\,
-  ST\, GB
+ sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH*\, RE\, FN\
+ , ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dikim sonrası besleme (Kent Tarım alanları)
@@ -1537,15 +1805,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f6842753bc-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (7. haft
  a)
 DESCRIPTION:Haftalık kontrol: yeni sürgünleri tel/desteğe bağla ve y
- önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH\, RE\,
-  FN\, ST\, GB
+ önlendir\, sıra arasını açık tut. Tarih öneri.\nSorumlu: SH*\, RE\
+ , FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ata Kent · Böğürtlen/frambuaz sürgün kontrolü (7. hafta
@@ -1555,7 +1823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:87c8f511d0-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270526T123000
 DTEND;TZID=Europe/Istanbul:20270526T143000
 SUMMARY:🌱 Mutlukent · Ders 18: Terraryum Nasıl Yapılır? / Terraryum
@@ -1571,7 +1839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fed43dea26-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270527T130000
 DTEND;TZID=Europe/Istanbul:20270527T150000
 SUMMARY:🌱 Ata Kent · Ders 19: Yağmur Suyu Hasadı
@@ -1585,13 +1853,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d2b9df86b-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Ata Kent – böğürtlen ve frambuaz ilk sürgünle
  ri bağlama\, yönlendirme (Kent Tarım ekibi)
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Ata Kent – böğürtlen ve frambuaz ilk sürgünler
@@ -1600,8 +1868,24 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1d8b3ed2e4-SH@kenttarim-2027
+DTSTAMP:20261222T082507Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+TRANSP:TRANSPARENT
+SUMMARY:🌱 Bitiyor: Ata Kent – çatı tadilatı için iletişim (yağ
+ ışların azaldığı dönem)
+DESCRIPTION:Sorumlu: SH*
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bitiyor: Ata Kent – çatı tadilatı için iletişim (yağı
+ şların azaldığı dönem)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b546e8ee05-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270602T123000
 DTEND;TZID=Europe/Istanbul:20270602T143000
 SUMMARY:🌱 Mutlukent · Ders 19: Yağmur Suyu Hasadı
@@ -1615,7 +1899,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:213c68e114-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270603T130000
 DTEND;TZID=Europe/Istanbul:20270603T150000
 SUMMARY:🌱 Ata Kent · Ders 20: Bahçenizi Güzelleştirmek İçin Tekni
@@ -1631,12 +1915,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0133d24855-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Uğurböceği üretimi
-DESCRIPTION:Sorumlu: SH\, RE
+DESCRIPTION:Sorumlu: SH*\, RE
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Uğurböceği üretimi
@@ -1645,7 +1929,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2dd9eab793-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;TZID=Europe/Istanbul:20270609T123000
 DTEND;TZID=Europe/Istanbul:20270609T143000
 SUMMARY:🌱 Mutlukent · Ders 20: Bahçenizi Güzelleştirmek İçin Tekn
@@ -1661,7 +1945,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a32f518915-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 TRANSP:TRANSPARENT
@@ -1669,8 +1953,8 @@ SUMMARY:🌱 Dikim sonrası besleme (Kent Tarım alanları)
 DESCRIPTION:Yalnız Kent Tarım alanları (68 m²: orta/küçük kasalar +
   her bostanda 1 parsel). Uygulama başına: 136 kg yanmış gübre\, 6\,8
   kg solucan gübresi\, 34 L hümik çözelti (0\,34 L asit). Kursiyer par
- sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH\, RE\, FN\,
-  ST\, GB
+ sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH*\, RE\, FN\
+ , ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dikim sonrası besleme (Kent Tarım alanları)
@@ -1679,7 +1963,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a7e2986a37-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 TRANSP:TRANSPARENT
@@ -1687,8 +1971,8 @@ SUMMARY:🌱 Dikim sonrası besleme (Kent Tarım alanları)
 DESCRIPTION:Yalnız Kent Tarım alanları (68 m²: orta/küçük kasalar +
   her bostanda 1 parsel). Uygulama başına: 136 kg yanmış gübre\, 6\,8
   kg solucan gübresi\, 34 L hümik çözelti (0\,34 L asit). Kursiyer par
- sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH\, RE\, FN\,
-  ST\, GB
+ sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH*\, RE\, FN\
+ , ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dikim sonrası besleme (Kent Tarım alanları)
@@ -1697,13 +1981,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08eab6ff38-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Enzim üretimi (2. dönem)
 DESCRIPTION:Mart 3H–Nisan 1H\, Temmuz 3H–Ağustos 1H. Detay: Üretimle
- r sayfası\nSorumlu: SH\, RE\, ST\, GB
+ r sayfası | FN eklendi (SH*\, 22.12.2026)\nSorumlu: SH*\, RE\, FN\, ST\,
+  GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Enzim üretimi (2. dönem)
@@ -1712,7 +1997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d45862d17-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 TRANSP:TRANSPARENT
@@ -1720,8 +2005,8 @@ SUMMARY:🌱 Dikim sonrası besleme (Kent Tarım alanları)
 DESCRIPTION:Yalnız Kent Tarım alanları (68 m²: orta/küçük kasalar +
   her bostanda 1 parsel). Uygulama başına: 136 kg yanmış gübre\, 6\,8
   kg solucan gübresi\, 34 L hümik çözelti (0\,34 L asit). Kursiyer par
- sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH\, RE\, FN\,
-  ST\, GB
+ sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH*\, RE\, FN\
+ , ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dikim sonrası besleme (Kent Tarım alanları)
@@ -1730,12 +2015,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98c4e38ddd-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Enzim üretimi (2. dönem)
-DESCRIPTION:Sorumlu: SH\, RE\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Enzim üretimi (2. dönem)
@@ -1744,13 +2029,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b2f6d50c1-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Tohum atma (güz)
 DESCRIPTION:Sera sayfasındaki ekim tarihlerinden\; 2. dönem Ağustos (g
- üz\, 2026 ile aynı)\nSorumlu: SH\, RE\, FN\, ST\, GB
+ üz\, 2026 ile aynı)\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Tohum atma (güz)
@@ -1759,7 +2044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:361cd1dd88-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 TRANSP:TRANSPARENT
@@ -1767,8 +2052,8 @@ SUMMARY:🌱 Dikim sonrası besleme (Kent Tarım alanları)
 DESCRIPTION:Yalnız Kent Tarım alanları (68 m²: orta/küçük kasalar +
   her bostanda 1 parsel). Uygulama başına: 136 kg yanmış gübre\, 6\,8
   kg solucan gübresi\, 34 L hümik çözelti (0\,34 L asit). Kursiyer par
- sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH\, RE\, FN\,
-  ST\, GB
+ sellerinde kursiyer kendi malzemesini kullanır.\nSorumlu: SH*\, RE\, FN\
+ , ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dikim sonrası besleme (Kent Tarım alanları)
@@ -1777,13 +2062,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5b8a8be4bd-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Bitiyor: Dikim sonrası besleme – Kent Tarım alanları (ya
  nmış gübre\, solucan gübresi\, hümik asit)
-DESCRIPTION:Sorumlu: SH\, RE\, FN\, ST\, GB
+DESCRIPTION:Sorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bitiyor: Dikim sonrası besleme – Kent Tarım alanları (yan
@@ -1793,13 +2078,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2147031e-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Bokaşi kompost yapımı (güz)
 DESCRIPTION:Nisan 2H–Mayıs 1H\, Ağustos 3H–4H. Detay: Üretimler say
- fası\nSorumlu: SH\, RE\, ST\, GB
+ fası | FN eklendi (SH*\, 22.12.2026)\nSorumlu: SH*\, RE\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Bokaşi kompost yapımı (güz)
@@ -1808,13 +2093,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d99ecb0068-SH@kenttarim-2027
-DTSTAMP:20261222T075942Z
+DTSTAMP:20261222T082507Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 TRANSP:TRANSPARENT
 SUMMARY:🌱 Başlıyor: Fideleme / şaşırtma (güz)
-DESCRIPTION:Sera sayfasındaki şaşırtma tarihlerinden\nSorumlu: SH\, RE
- \, FN\, ST\, GB
+DESCRIPTION:Sera sayfasındaki şaşırtma tarihlerinden\nSorumlu: SH*\, R
+ E\, FN\, ST\, GB*
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Başlıyor: Fideleme / şaşırtma (güz)

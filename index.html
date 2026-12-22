@@ -133,7 +133,7 @@ input.i:focus,select.i:focus,textarea.i:focus{outline:none;border-color:rgba(61,
 <nav id="nav"></nav>
 <script src="./data.js"></script>
 <script>
-const APP_VERSION = '2026.12.22-1';
+const APP_VERSION = '2026.12.22-2';
 const IC={play:'<path d="M7 5l12 7-12 7z"/>',stop:'<rect x="6" y="6" width="12" height="12" rx="2"/>',seed:'<path d="M12 20v-8M12 12c0-4 3-7 7-7 0 4-3 7-7 7zM12 15c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/>',pot:'<path d="M6 13h12l-1.5 7h-9zM12 13V8M12 8c0-2.5 2-4 4.5-4 0 2.5-2 4-4.5 4zM12 10c0-2-1.6-3.2-3.6-3.2 0 2 1.6 3.2 3.6 3.2z"/>',shovel:'<path d="M14 4l6 6M17 7l-8.5 8.5M5 15l4 4-3 1-2-2z"/>',drop:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/>',cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',flag:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',loop:'<path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2M20 4v5h-5M4 20v-5h5"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 14v4M10 16h4"/>',bell:'<path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/>'};
 const svg=(k,c)=>`<svg viewBox="0 0 24 24">${IC[k]}</svg>`;
 const KIND={baslar:['play','#3ddc84','İş başlıyor'],biter:['stop','#94a3b8','İş bitiyor'],ekim:['seed','#a3e635','Tohum ekimi'],sasirtma:['pot','#facc15','Şaşırtma'],dikim:['shovel','#ffb547','Dikim'],besleme:['drop','#22d3ee','Besleme'],kritik:['alert','#ff5c7a','Son tarih'],ders:['cap','#818cf8','Ders'],tatil:['flag','#c084fc','Tatil']};
@@ -147,10 +147,11 @@ function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'
 function addDays(s,n){const d=new Date(s+'T12:00');d.setDate(d.getDate()+n);return iso(d)}
 function fmt(s,withDay){const d=new Date(s+'T12:00');return d.getDate()+' '+AY[d.getMonth()]+(withDay?' '+GUN[d.getDay()]:'')}
 let who=ls.get('who','');let tab=ls.get('tab','bugun');let done=ls.get('done',{});let kindF=ls.get('kindF','');let mine=ls.get('mine',true);
+const LAB=Object.fromEntries(PLAN.team.map(([k,n])=>[k,n]));const lab=c=>LAB[c]||c;
 function forMe(e){return !who||!e.p.length||e.p.includes(who)}
 function evRow(e,showDate){
   const k=KIND[e.kind];const d=done[e.id];
-  const ppl=e.p.length&&e.p.length<5?e.p.map(x=>'<span class="pill">'+x+'</span>').join(''):(e.p.length===5?'<span class="pill">Tüm ekip</span>':'');
+  const ppl=e.p.length&&e.p.length<5?e.p.map(x=>'<span class="pill">'+lab(x)+'</span>').join(''):(e.p.length===5?'<span class="pill">Tüm ekip</span>':'');
   const extra=e.kind==='kritik'?'<span class="pill w">Son tarih</span>':'';
   return `<div class="ev ${d?'done':''}" data-id="${e.id}"><div class="dot" style="--c:${k[1]}">${svg(k[0])}</div><div><div class="t">${e.title}</div><div class="m">${showDate?fmt(e.date,true)+(e.time||extra||ppl?' · ':''):''}${e.time?e.time+(e.loc?' · '+e.loc:'')+(extra||ppl?' · ':''):''}${extra}${ppl}</div>${e.note?`<div class="m">${e.note}</div>`:''}</div>${e.custom?`<button class="ck" data-ics="${e.id}" aria-label="Takvime ekle" style="color:var(--a2)">${svg('cal')}</button><button class="ck" data-cdel="${e.id}" aria-label="Sil" style="color:var(--mut)">${svg('trash')}</button>`:''}${e.kind!=='tatil'?'<button class="ck" aria-label="Yapıldı"><span>✓</span></button>':''}</div>`}
 function list(evs,showDate,emptyMsg){return evs.length?'<div class="card">'+evs.map(e=>evRow(e,showDate)).join('')+'</div>':`<div class="empty">${emptyMsg||'Kayıt yok.'}</div>`}
@@ -173,7 +174,7 @@ bugun(){
   h+=`<h2>Yarın</h2>`+list(mineEv.filter(e=>e.date===tm),false,'Yarın için planlı bir iş yok.');
   h+=`<h2>Önümüzdeki 7 gün</h2>`+list(mineEv.filter(e=>e.date>tm&&e.date<=w),true,'Bu hafta başka iş yok.');
   const og=ongoing(t);
-  h+=`<h2>Devam eden işler</h2>`+(og.length?'<div class="card">'+og.map(x=>{const s=x.spans.find(([a,b])=>a<=t&&t<=b);return `<div class="ev"><div class="dot" style="--c:#3ddc84">${svg('loop')}</div><div><div class="t">${x.n}</div><div class="m">${fmt(s[0])} – ${fmt(s[1])} · ${x.p.join(', ')}${x.dis?' · Dış ekip':''}</div></div></div>`}).join('')+'</div>':'<div class="empty">Şu an süren bir iş yok.</div>');
+  h+=`<h2>Devam eden işler</h2>`+(og.length?'<div class="card">'+og.map(x=>{const s=x.spans.find(([a,b])=>a<=t&&t<=b);return `<div class="ev"><div class="dot" style="--c:#3ddc84">${svg('loop')}</div><div><div class="t">${x.n}</div><div class="m">${fmt(s[0])} – ${fmt(s[1])} · ${x.p.map(lab).join(', ')}${x.dis?' · <b>Dış ekip</b>':''}</div></div></div>`}).join('')+'</div>':'<div class="empty">Şu an süren bir iş yok.</div>');
   if(t<first||!mineEv.some(e=>e.date>=t&&e.date<=w)){const nx=mineEv.filter(e=>e.date>w).slice(0,5);h+='<h2>Sıradaki işler</h2>'+list(nx,true)}
   return h},
 takvim(){
@@ -189,7 +190,7 @@ isler(){
   let h='<div class="note">Ocak–Ağustos 2027. Turuncu taralı: tahmini tarih (teyit gerekli). Kırmızı çizgi: bugün.</div>';
   let g='';PLAN.tasks.filter(x=>!who||!mine||x.p.includes(who)).forEach(x=>{
     if(x.g!==g){g=x.g;h+=`<h2>${g}</h2><div class="months">${AY.slice(0,8).map(a=>'<span>'+a.slice(0,3)+'</span>').join('')}</div>`}
-    h+=`<div class="card gantt"><div class="row"><div class="t"><b>${x.n}</b></div><div class="m note">${x.spans.map(([a,b])=>fmt(a)+' – '+fmt(b)).join(' · ')} · ${x.p.join(', ')}${x.dis?' · Dış ekip':''}${x.src==='TAHMİN'?' <span class="pill a">Tahmin</span>':''}</div><div class="bar">${x.spans.map(([a,b])=>`<i class="${x.src==='TAHMİN'?'t':''}" style="left:${pc(a)}%;width:${Math.max(1.2,pc(b)-pc(a)+0.4)}%"></i>`).join('')}${nowL}</div>${x.note?`<div class="note" style="margin-top:6px">${x.note}</div>`:''}</div></div>`});
+    h+=`<div class="card gantt"><div class="row"><div class="t"><b>${x.n}</b></div><div class="m note">${x.spans.map(([a,b])=>fmt(a)+' – '+fmt(b)).join(' · ')}${x.p.length?' · '+x.p.map(lab).join(', '):''}${x.dis?' · <b>Dış ekip</b>':''}${x.src==='TAHMİN'?' <span class="pill a">Tahmin</span>':''}</div><div class="bar">${x.spans.map(([a,b])=>`<i class="${x.src==='TAHMİN'?'t':''}" style="left:${pc(a)}%;width:${Math.max(1.2,pc(b)-pc(a)+0.4)}%"></i>`).join('')}${nowL}</div>${x.note?`<div class="note" style="margin-top:6px">${x.note}</div>`:''}</div></div>`});
   h=`<div class="chips"><button class="chip ${mine?'on':''}" data-mine="1">${who?'Yalnız benim':'Tüm ekip'}</button></div>`+h;
   return h},
 bostan(){
@@ -205,8 +206,8 @@ hatirlat(){
   const perm=('Notification' in window)?Notification.permission:'yok';
   const c=who||'ekip';
   let h=`<h2>Hatırlatmalar</h2>
-  <div class="card"><b>1. Telefon takvimine ekle (önerilen)</b><div class="note">${who?who+' için':'Tüm ekip için'} ${PLAN.ev.filter(e=>e.kind!=='tatil'&&forMe(e)).length} kayıt. Her iş için bir gün önce saat 09.00'da, derslerden 2 saat önce, kritik son tarihlerden 1 hafta önce hatırlatma çalar. Uygulama kapalıyken de çalışır.</div>
-  <a class="btn" href="./takvim-${c}.ics" download>${svg('cal')}Takvimime ekle (${c})</a>
+  <div class="card"><b>1. Telefon takvimine ekle (önerilen)</b><div class="note">${who?lab(who)+' için':'Tüm ekip için'} ${PLAN.ev.filter(e=>e.kind!=='tatil'&&forMe(e)).length} kayıt. Her iş için bir gün önce saat 09.00'da, derslerden 2 saat önce, kritik son tarihlerden 1 hafta önce hatırlatma çalar. Uygulama kapalıyken de çalışır.</div>
+  <a class="btn" href="./takvim-${c}.ics" download>${svg('cal')}Takvimime ekle (${who?lab(who):'ekip'})</a>
   <details><summary>iPhone'da nasıl?</summary><div class="note">Düğmeye dokunun, açılan ekranda <b>Tümünü Ekle</b> deyin ve takvimi seçin. Uygulama ana ekrandan açıldığında dosya açılmazsa bu sayfayı Safari'de açıp tekrar deneyin.</div></details>
   <details><summary>Android'de nasıl?</summary><div class="note">Dosya inince bildirimden ya da İndirilenler'den açın, <b>Google Takvim</b> ile içe aktarın. Açılmazsa Google Takvim'i bilgisayarda açıp Ayarlar › İçe aktar ile yükleyin; hatırlatmalar telefona gelir.</div></details>
   <div class="note">Plan değişirse uygulamada "Yeni sürüm yüklendi" uyarısı çıkar; o zaman eski etkinlikleri silip dosyayı yeniden ekleyin.</div></div>
@@ -215,7 +216,7 @@ hatirlat(){
   ${perm!=='granted'&&perm!=='yok'?'<button class="btn o" id="askN">'+svg('bell')+'Bildirimlere izin ver</button>':''}${perm==='granted'?'<button class="btn o" id="testN">'+svg('bell')+'Deneme bildirimi gönder</button>':''}</div>
   <div class="card"><b>Ana ekrana ekleme</b><div class="note">iPhone: Safari'de Paylaş › Ana Ekrana Ekle. Android: Chrome menüsü › Uygulamayı yükle / Ana ekrana ekle.</div></div>
   <h2>Ben kimim?</h2><div class="note">Üstteki seçimle yalnız size düşen işleri görürsünüz. "Yapıldı" işaretleri yalnız bu telefonda saklanır, ekiple paylaşılmaz.</div>
-  <div class="card">${PLAN.team.map(([k,n])=>`<div>${k}${n!==k?' · '+n:''}</div>`).join('')}</div>`;
+  <div class="card">${PLAN.team.map(([k,n])=>`<div>${n}</div>`).join('')}</div>`;
   return h}};
 /* ---------- ortak: özel kayıtlar ---------- */
 IC.plus='<path d="M12 5v14M5 12h14"/>';IC.tool='<path d="M14 7l3-3 3 3-3 3M17 4l-9 9M4 20l5-5M8 13l3 3"/>';IC.check='<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l3 3 5-6"/>';IC.cam='<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>';IC.sun='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>';IC.cloud='<path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 18z"/>';IC.rain='<path d="M7 14h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 14zM8 17l-1 3M12 17l-1 3M16 17l-1 3"/>';IC.snow='<path d="M7 13h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 13zM8 17h.01M12 19h.01M16 17h.01M10 21h.01M14 21h.01"/>';IC.trash='<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>';IC.pin='<path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>';
@@ -228,7 +229,7 @@ function closeSheet(){$('#sheet').classList.remove('on')}
 function addForm(pre){pre=pre||{};openSheet(`<h3>Hızlı ekle</h3><div class="note">Sahadan yeni iş ya da hatırlatma. Yalnız bu telefonda saklanır.</div>
  <label class="f">Başlık</label><input class="i" id="qT" placeholder="Örn. Ata Kent musluk tamiri" value="${pre.title||''}">
  <div class="row2"><div><label class="f">Tarih</label><input class="i" type="date" id="qD" value="${pre.date||today()}"></div><div><label class="f">Saat (isteğe bağlı)</label><input class="i" type="time" id="qH"></div></div>
- <label class="f">Kimin işi</label><select class="i" id="qP"><option value="">Tüm ekip</option>${PLAN.team.map(([k])=>`<option ${k===who?'selected':''}>${k}</option>`).join('')}</select>
+ <label class="f">Kimin işi</label><select class="i" id="qP"><option value="">Tüm ekip</option>${PLAN.team.map(([k])=>`<option value="${k}" ${k===who?'selected':''}>${lab(k)}</option>`).join('')}</select>
  <label class="f">Not</label><textarea class="i" id="qN"></textarea>
  <button class="btn" id="qSave">${svg('plus')}Kaydet</button><button class="btn o" id="qCancel">Vazgeç</button>`);}
 function saveForm(){const t=$('#qT').value.trim(),d=$('#qD').value;if(!t||!d){toast('Başlık ve tarih gerekli.');return}
@@ -285,7 +286,7 @@ V.saha=function(){
    <div class="st3">${ST.map(([k,t],i)=>`<button class="s${i} ${(v.s||'')===k?'on':''}" data-st="${k}">${t}</button>`).join('')}<label class="mini" style="display:flex;align-items:center;gap:4px">${svg('cam')}<input type="file" accept="image/*" capture="environment" data-foto hidden>Foto</label><button class="mini" data-note>Not${v.n?' ✎':''}</button></div>
    ${v.n?`<div class="m" style="margin-top:6px;color:var(--ink)">📝 ${v.n.replace(/</g,'&lt;')}</div>`:''}<div class="ph" data-ph="${key}"></div></div>`});
  if(g)h+='</div>';else h+='<div class="empty">Bu filtrede madde yok.</div>';
- h+='<div class="note">İşaretler, notlar ve fotoğraflar yalnız bu telefonda saklanır. Kaynak: Bostan Hazırlık Kontrol Listesi v19.</div>';
+ h+='<div class="note">İşaretler, notlar ve fotoğraflar yalnız bu telefonda saklanır. Kaynak: Bostan Hazırlık Kontrol Listesi v20.</div>';
  setTimeout(loadPhotos,0);return h};
 async function loadPhotos(){const fl=ls.get('klf',{});for(const el of document.querySelectorAll('[data-ph]')){const ids=fl[el.dataset.ph]||[];let html='';for(const id of ids){const b=await fotoGet(id);if(b)html+=`<img src="${URL.createObjectURL(b)}" data-fid="${id}" alt="foto">`}el.innerHTML=html}}
 
@@ -343,12 +344,12 @@ const TABS=[['bugun','Bugün','<path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.
 if(!TABS.some(t=>t[0]===tab)){aSub=['isler','bostan','hatirlat'].includes(tab)?tab:'hesap';tab='araclar'}
 function render(){
   $('#nav').innerHTML=TABS.map(([k,l,svg])=>`<button data-tab="${k}" class="${tab===k?'on':''}"><svg viewBox="0 0 24 24">${svg}</svg>${l}</button>`).join('');
-  $('#main').innerHTML=V[tab]()+`<footer>Kaynak: 2027 Bahar İş Planı v21 · Sürüm ${APP_VERSION}</footer>`;
+  $('#main').innerHTML=V[tab]()+`<footer>Kaynak: 2027 Bahar İş Planı v23 · Sürüm ${APP_VERSION}</footer>`;
   $('#fab').style.display=(tab==='bugun'||tab==='takvim')?'grid':'none';
   if(tab==='bugun')loadWx().then(w=>{const b=document.getElementById('wxBox');if(b&&w)b.innerHTML=wxHtml(w)});
   if(tab==='takvim'){const el=document.getElementById('m'+today().slice(0,7));if(el)el.scrollIntoView()}
 }
-$('#who').innerHTML='<option value="">Tüm ekip</option>'+PLAN.team.map(([k])=>`<option value="${k}">${k}</option>`).join('');
+$('#who').innerHTML='<option value="">Tüm ekip</option>'+PLAN.team.map(([k])=>`<option value="${k}">${lab(k)}</option>`).join('');
 $('#who').value=who;
 $('#who').onchange=e=>{who=e.target.value;ls.set('who',who);saveWho();render();window.scrollTo(0,0)};
 document.addEventListener('change',async e=>{
